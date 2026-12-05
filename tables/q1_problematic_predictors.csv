@@ -1,0 +1,12 @@
+condition,rows,cancel_rate_if_true,cancel_rate_otherwise,decision
+reservation_status = 'Check-Out',15589,0.0,1.0,excluded: target-derived
+required_car_parking_spaces > 0,3266,0.0,0.2796516046063015,excluded: post-booking
+assigned_room_type ≠ reserved_room_type,4234,0.042512990080302314,0.28527170208810954,excluded: post-booking
+booking_changes > 0,4257,0.14399812074230678,0.25881111938446266,excluded: post-booking
+deposit_type = 'Non Refund',103,0.8446601941747572,0.23172175629008387,kept
+total_of_special_requests > 0,9840,0.2165650406504065,0.2518750593373208,kept
+previous_cancellations > 0,332,0.6536144578313253,0.22788284017763585,kept
+country = 'PRT' (the hotel's own country),8546,0.34355253919962553,0.15625264225923735,excluded: updated at check-in
+country is missing,273,0.05128205128205128,0.2373134328358209,excluded: updated at check-in
+agent is missing,3985,0.10664993726474278,0.265987307786185,kept ('missing' level)
+company is present,1502,0.09454061251664447,0.24598590429759948,kept

@@ -1,0 +1,11 @@
+\begin{tabular}{llllll}
+\toprule
+ & spearman\_rho & p\_value & top5\_overlap & top5\_impurity & top5\_permutation \\
+model &  &  &  &  &  \\
+\midrule
+Decision Tree & 0.7109 & 0.0001 & 4 & lead\_time, agent, total\_of\_special\_requests, previous\_cancellations, customer\_type & agent, lead\_time, customer\_type, total\_of\_special\_requests, stays\_in\_weekend\_nights \\
+Random Forest & -0.0682 & 0.7572 & 2 & lead\_time, adr, arrival\_date\_day\_of\_month, agent, arrival\_date\_week\_number & agent, lead\_time, market\_segment, customer\_type, total\_of\_special\_requests \\
+AdaBoost & 0.6461 & 0.0009 & 2 & agent, lead\_time, company, previous\_bookings\_not\_canceled, adults & agent, lead\_time, customer\_type, market\_segment, total\_of\_special\_requests \\
+Gradient Boosting & 0.7006 & 0.0002 & 2 & lead\_time, agent, adr, total\_of\_special\_requests, previous\_cancellations & agent, lead\_time, market\_segment, arrival\_date\_week\_number, customer\_type \\
+\bottomrule
+\end{tabular}

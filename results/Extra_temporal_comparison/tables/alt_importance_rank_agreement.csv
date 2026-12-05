@@ -1,0 +1,5 @@
+model,n_features,spearman,kendall,top10_overlap,top3_stratified,top3_temporal
+Decision Tree,23,0.6621485806290922,0.5918556023193138,7,"agent, lead_time, total_of_special_requests","agent, lead_time, customer_type"
+Random Forest,23,0.6600790513833992,0.5177865612648221,8,"lead_time, agent, total_of_special_requests","agent, lead_time, market_segment"
+AdaBoost,23,0.8478854671595905,0.7012007841428443,9,"agent, lead_time, total_of_special_requests","agent, lead_time, customer_type"
+Gradient Boosting,23,0.7193675889328064,0.541501976284585,8,"lead_time, agent, total_of_special_requests","agent, lead_time, market_segment"

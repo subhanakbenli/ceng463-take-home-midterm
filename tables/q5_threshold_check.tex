@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrrrrl}
+\toprule
+ & oof\_macro\_f1\_at\_0.5 & threshold\_max\_oof\_macro\_f1 & oof\_macro\_f1\_at\_threshold & val\_macro\_f1\_default\_rule & val\_macro\_f1\_at\_0.5 & val\_macro\_f1\_at\_threshold & val\_gain\_from\_threshold & val\_rank\_default\_rule & val\_rank\_at\_threshold & threshold\_grid \\
+model &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+logreg & 0.6919 & 0.4000 & 0.7208 & 0.6835 & 0.6835 & 0.7050 & 0.0214 & 6 & 5 & 0.05 to 0.95 by 0.01, chosen on out-of-fold training predictions \\
+nb & 0.6699 & 0.5700 & 0.6713 & 0.6611 & 0.6611 & 0.6632 & 0.0021 & 7 & 7 & 0.05 to 0.95 by 0.01, chosen on out-of-fold training predictions \\
+knn & 0.6879 & 0.4100 & 0.6999 & 0.6838 & 0.6840 & 0.6955 & 0.0117 & 5 & 6 & 0.05 to 0.95 by 0.01, chosen on out-of-fold training predictions \\
+tree & 0.7037 & 0.3800 & 0.7229 & 0.6860 & 0.6860 & 0.7080 & 0.0220 & 3 & 3 & 0.05 to 0.95 by 0.01, chosen on out-of-fold training predictions \\
+rf & 0.7281 & 0.4100 & 0.7388 & 0.7186 & 0.7203 & 0.7360 & 0.0173 & 1 & 1 & 0.05 to 0.95 by 0.01, chosen on out-of-fold training predictions \\
+adaboost & 0.6992 & 0.4900 & 0.7207 & 0.6842 & 0.6842 & 0.7054 & 0.0212 & 4 & 4 & 0.05 to 0.95 by 0.01, chosen on out-of-fold training predictions \\
+gb & 0.7255 & 0.4000 & 0.7354 & 0.7082 & 0.7082 & 0.7161 & 0.0079 & 2 & 2 & 0.05 to 0.95 by 0.01, chosen on out-of-fold training predictions \\
+\bottomrule
+\end{tabular}

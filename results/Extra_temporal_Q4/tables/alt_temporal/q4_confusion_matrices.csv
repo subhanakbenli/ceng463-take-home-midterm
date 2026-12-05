@@ -1,0 +1,11 @@
+model,true,not canceled,canceled
+k-NN (Q2 reference),not canceled,4240,399
+k-NN (Q2 reference),canceled,1439,713
+Decision Tree,not canceled,4403,236
+Decision Tree,canceled,1419,733
+Random Forest,not canceled,4418,221
+Random Forest,canceled,1475,677
+AdaBoost,not canceled,4552,87
+AdaBoost,canceled,1615,537
+Gradient Boosting,not canceled,4356,283
+Gradient Boosting,canceled,1437,715

@@ -1,0 +1,19 @@
+\begin{tabular}{llrrrr}
+\toprule
+ &  & precision & recall & f1 & support \\
+model & class &  &  &  &  \\
+\midrule
+\multirow[t]{2}{*}{Majority dummy} & not canceled & 0.6831 & 1.0000 & 0.8117 & 4639 \\
+ & canceled & 0.0000 & 0.0000 & 0.0000 & 2152 \\
+\cline{1-6}
+\multirow[t]{2}{*}{Logistic Regression} & not canceled & 0.7597 & 0.9521 & 0.8451 & 4639 \\
+ & canceled & 0.7728 & 0.3508 & 0.4826 & 2152 \\
+\cline{1-6}
+\multirow[t]{2}{*}{Naive Bayes} & not canceled & 0.8518 & 0.6428 & 0.7327 & 4639 \\
+ & canceled & 0.4964 & 0.7588 & 0.6001 & 2152 \\
+\cline{1-6}
+\multirow[t]{2}{*}{k-NN} & not canceled & 0.7466 & 0.9140 & 0.8219 & 4639 \\
+ & canceled & 0.6412 & 0.3313 & 0.4369 & 2152 \\
+\cline{1-6}
+\bottomrule
+\end{tabular}

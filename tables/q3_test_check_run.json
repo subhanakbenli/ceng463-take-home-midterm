@@ -1,0 +1,7 @@
+{
+  "run_at": "2026-12-02T13:24:15+00:00",
+  "seed": 42,
+  "q3_final_configs_sha256": "e4082aa184440ce8ccba957bbdac447fcd1a58b379905fabfad225536b808d8a",
+  "test_rows": 399,
+  "selected_model": "rf"
+}

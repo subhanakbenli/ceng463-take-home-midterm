@@ -1,0 +1,55 @@
+\begin{tabular}{lllrrrr}
+\toprule
+ &  &  & precision & recall & f1 & support \\
+fit & model & class &  &  &  &  \\
+\midrule
+\multirow[t]{16}{*}{primary} & \multirow[t]{2}{*}{dummy} & not canceled & 0.7651 & 1.0000 & 0.8669 & 5196 \\
+ &  & canceled & 0.0000 & 0.0000 & 0.0000 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{logreg} & not canceled & 0.8316 & 0.9453 & 0.8848 & 5196 \\
+ &  & canceled & 0.6787 & 0.3762 & 0.4841 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{nb} & not canceled & 0.8636 & 0.7716 & 0.8150 & 5196 \\
+ &  & canceled & 0.4477 & 0.6031 & 0.5139 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{knn} & not canceled & 0.8376 & 0.9288 & 0.8808 & 5196 \\
+ &  & canceled & 0.6404 & 0.4132 & 0.5023 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{tree} & not canceled & 0.8382 & 0.9319 & 0.8825 & 5196 \\
+ &  & canceled & 0.6509 & 0.4138 & 0.5059 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{rf} & not canceled & 0.8544 & 0.9298 & 0.8905 & 5196 \\
+ &  & canceled & 0.6790 & 0.4840 & 0.5652 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{adaboost} & not canceled & 0.8355 & 0.9492 & 0.8887 & 5196 \\
+ &  & canceled & 0.7027 & 0.3912 & 0.5026 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{gb} & not canceled & 0.8503 & 0.9282 & 0.8876 & 5196 \\
+ &  & canceled & 0.6667 & 0.4677 & 0.5497 & 1595 \\
+\cline{1-7} \cline{2-7}
+\multirow[t]{16}{*}{secondary} & \multirow[t]{2}{*}{dummy} & not canceled & 0.7651 & 1.0000 & 0.8669 & 5196 \\
+ &  & canceled & 0.0000 & 0.0000 & 0.0000 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{logreg} & not canceled & 0.8325 & 0.9452 & 0.8853 & 5196 \\
+ &  & canceled & 0.6805 & 0.3806 & 0.4881 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{nb} & not canceled & 0.8633 & 0.7719 & 0.8151 & 5196 \\
+ &  & canceled & 0.4476 & 0.6019 & 0.5134 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{knn} & not canceled & 0.8328 & 0.9271 & 0.8774 & 5196 \\
+ &  & canceled & 0.6236 & 0.3937 & 0.4827 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{tree} & not canceled & 0.8388 & 0.9317 & 0.8828 & 5196 \\
+ &  & canceled & 0.6520 & 0.4169 & 0.5086 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{rf} & not canceled & 0.8516 & 0.9313 & 0.8897 & 5196 \\
+ &  & canceled & 0.6781 & 0.4715 & 0.5562 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{adaboost} & not canceled & 0.8352 & 0.9471 & 0.8876 & 5196 \\
+ &  & canceled & 0.6941 & 0.3912 & 0.5004 & 1595 \\
+\cline{2-7}
+ & \multirow[t]{2}{*}{gb} & not canceled & 0.8492 & 0.9215 & 0.8839 & 5196 \\
+ &  & canceled & 0.6461 & 0.4671 & 0.5422 & 1595 \\
+\cline{1-7} \cline{2-7}
+\bottomrule
+\end{tabular}

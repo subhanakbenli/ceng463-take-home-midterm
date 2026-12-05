@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+ & cv\_rmse\_drop & cv\_rmse\_drop\_std & cv\_rmse\_impute\_indicator & cv\_rmse\_impute\_indicator\_std & paired\_difference\_mean & paired\_difference\_se \\
+model &  &  &  &  &  &  \\
+\midrule
+OLS & 0.1443 & 0.0086 & 0.1482 & 0.0115 & 0.0039 & 0.0014 \\
+Ridge (alpha tuned in inner CV) & 0.1409 & 0.0080 & 0.1407 & 0.0088 & -0.0002 & 0.0005 \\
+Random forest (300 trees) & 0.1430 & 0.0132 & 0.1431 & 0.0129 & 0.0001 & 0.0003 \\
+\bottomrule
+\end{tabular}

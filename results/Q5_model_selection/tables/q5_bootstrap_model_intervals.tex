@@ -1,0 +1,47 @@
+\begin{tabular}{llrrrrlr}
+\toprule
+ &  & observed & ci\_low & ci\_high & bootstrap\_sd & sampling\_unit & n\_resamples \\
+model & metric &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{4}{*}{dummy} & accuracy & 0.7651 & 0.7550 & 0.7748 & 0.0051 & one booking (row), resampled with replacement & 5000 \\
+ & f1\_macro & 0.4335 & 0.4302 & 0.4366 & 0.0016 & one booking (row), resampled with replacement & 5000 \\
+ & roc\_auc & 0.5000 & 0.5000 & 0.5000 & 0.0000 & one booking (row), resampled with replacement & 5000 \\
+ & pr\_auc & 0.2349 & 0.2252 & 0.2450 & 0.0051 & one booking (row), resampled with replacement & 5000 \\
+\cline{1-8}
+\multirow[t]{4}{*}{logreg} & accuracy & 0.8137 & 0.8044 & 0.8230 & 0.0047 & one booking (row), resampled with replacement & 5000 \\
+ & f1\_macro & 0.6835 & 0.6695 & 0.6974 & 0.0071 & one booking (row), resampled with replacement & 5000 \\
+ & roc\_auc & 0.7844 & 0.7710 & 0.7980 & 0.0069 & one booking (row), resampled with replacement & 5000 \\
+ & pr\_auc & 0.5976 & 0.5739 & 0.6212 & 0.0123 & one booking (row), resampled with replacement & 5000 \\
+\cline{1-8}
+\multirow[t]{4}{*}{nb} & accuracy & 0.7313 & 0.7210 & 0.7416 & 0.0053 & one booking (row), resampled with replacement & 5000 \\
+ & f1\_macro & 0.6611 & 0.6492 & 0.6735 & 0.0063 & one booking (row), resampled with replacement & 5000 \\
+ & roc\_auc & 0.7410 & 0.7271 & 0.7555 & 0.0072 & one booking (row), resampled with replacement & 5000 \\
+ & pr\_auc & 0.4867 & 0.4622 & 0.5131 & 0.0131 & one booking (row), resampled with replacement & 5000 \\
+\cline{1-8}
+\multirow[t]{4}{*}{knn} & accuracy & 0.8028 & 0.7934 & 0.8121 & 0.0048 & one booking (row), resampled with replacement & 5000 \\
+ & f1\_macro & 0.6838 & 0.6702 & 0.6973 & 0.0069 & one booking (row), resampled with replacement & 5000 \\
+ & roc\_auc & 0.7788 & 0.7654 & 0.7922 & 0.0068 & one booking (row), resampled with replacement & 5000 \\
+ & pr\_auc & 0.5575 & 0.5322 & 0.5844 & 0.0134 & one booking (row), resampled with replacement & 5000 \\
+\cline{1-8}
+\multirow[t]{4}{*}{tree} & accuracy & 0.8086 & 0.7991 & 0.8174 & 0.0047 & one booking (row), resampled with replacement & 5000 \\
+ & f1\_macro & 0.6860 & 0.6719 & 0.6992 & 0.0070 & one booking (row), resampled with replacement & 5000 \\
+ & roc\_auc & 0.7941 & 0.7808 & 0.8068 & 0.0067 & one booking (row), resampled with replacement & 5000 \\
+ & pr\_auc & 0.5631 & 0.5394 & 0.5874 & 0.0122 & one booking (row), resampled with replacement & 5000 \\
+\cline{1-8}
+\multirow[t]{4}{*}{rf} & accuracy & 0.8218 & 0.8127 & 0.8305 & 0.0046 & one booking (row), resampled with replacement & 5000 \\
+ & f1\_macro & 0.7186 & 0.7051 & 0.7313 & 0.0067 & one booking (row), resampled with replacement & 5000 \\
+ & roc\_auc & 0.8251 & 0.8129 & 0.8372 & 0.0062 & one booking (row), resampled with replacement & 5000 \\
+ & pr\_auc & 0.6495 & 0.6265 & 0.6727 & 0.0117 & one booking (row), resampled with replacement & 5000 \\
+\cline{1-8}
+\multirow[t]{4}{*}{adaboost} & accuracy & 0.8118 & 0.8024 & 0.8209 & 0.0047 & one booking (row), resampled with replacement & 5000 \\
+ & f1\_macro & 0.6842 & 0.6700 & 0.6979 & 0.0071 & one booking (row), resampled with replacement & 5000 \\
+ & roc\_auc & 0.8026 & 0.7900 & 0.8153 & 0.0065 & one booking (row), resampled with replacement & 5000 \\
+ & pr\_auc & 0.6082 & 0.5844 & 0.6325 & 0.0122 & one booking (row), resampled with replacement & 5000 \\
+\cline{1-8}
+\multirow[t]{4}{*}{gb} & accuracy & 0.8133 & 0.8039 & 0.8223 & 0.0048 & one booking (row), resampled with replacement & 5000 \\
+ & f1\_macro & 0.7082 & 0.6944 & 0.7215 & 0.0068 & one booking (row), resampled with replacement & 5000 \\
+ & roc\_auc & 0.8202 & 0.8080 & 0.8325 & 0.0061 & one booking (row), resampled with replacement & 5000 \\
+ & pr\_auc & 0.6359 & 0.6123 & 0.6601 & 0.0121 & one booking (row), resampled with replacement & 5000 \\
+\cline{1-8}
+\bottomrule
+\end{tabular}

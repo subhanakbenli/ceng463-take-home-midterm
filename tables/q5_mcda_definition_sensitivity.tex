@@ -1,0 +1,47 @@
+\begin{tabular}{lllrllrr}
+\toprule
+ &  &  & is\_baseline & winner & runner\_up & margin & winner\_changed \\
+criterion & definition & normalisation &  &  &  &  &  \\
+\midrule
+\multirow[t]{4}{*}{(baseline)} & \multirow[t]{4}{*}{baseline definitions of all criteria} & measured min-max, rubric fixed 1-5 & True & tree & rf & 0.0595 & False \\
+ &  & min-max for every criterion & False & tree & logreg & 0.1500 & False \\
+ &  & rank & False & tree & rf & 0.0333 & False \\
+ &  & ratio to best & False & tree & logreg & 0.0198 & False \\
+\cline{1-8} \cline{2-8}
+\multirow[t]{20}{*}{robustness\_missing} & \multirow[t]{4}{*}{retained skill, missing values} & measured min-max, rubric fixed 1-5 & False & tree & rf & 0.1070 & False \\
+ &  & min-max for every criterion & False & tree & logreg & 0.1341 & False \\
+ &  & rank & False & tree & rf & 0.1333 & False \\
+ &  & ratio to best & False & tree & logreg & 0.0290 & False \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{retained ratio, missing values} & measured min-max, rubric fixed 1-5 & False & tree & rf & 0.1146 & False \\
+ &  & min-max for every criterion & False & tree & logreg & 0.1324 & False \\
+ &  & rank & False & tree & rf & 0.1333 & False \\
+ &  & ratio to best & False & tree & logreg & 0.0194 & False \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{Macro-F1 at the highest missing rate} & measured min-max, rubric fixed 1-5 & False & tree & rf & 0.0841 & False \\
+ &  & min-max for every criterion & False & tree & logreg & 0.1386 & False \\
+ &  & rank & False & tree & rf & 0.1167 & False \\
+ &  & ratio to best & False & tree & logreg & 0.0224 & False \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{mean Macro-F1 under numeric noise} & measured min-max, rubric fixed 1-5 & False & tree & rf & 0.0695 & False \\
+ &  & min-max for every criterion & False & tree & logreg & 0.1436 & False \\
+ &  & rank & False & tree & rf & 0.0833 & False \\
+ &  & ratio to best & False & tree & logreg & 0.0215 & False \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{retained skill, numeric noise} & measured min-max, rubric fixed 1-5 & False & tree & rf & 0.1229 & False \\
+ &  & min-max for every criterion & False & tree & logreg & 0.1752 & False \\
+ &  & rank & False & tree & rf & 0.1333 & False \\
+ &  & ratio to best & False & tree & logreg & 0.0342 & False \\
+\cline{1-8} \cline{2-8}
+\multirow[t]{8}{*}{stability\_over\_time} & \multirow[t]{4}{*}{later-period ROC-AUC} & measured min-max, rubric fixed 1-5 & False & tree & rf & 0.0184 & False \\
+ &  & min-max for every criterion & False & tree & rf & 0.1184 & False \\
+ &  & rank & False & tree & rf & 0.0333 & False \\
+ &  & ratio to best & False & tree & logreg & 0.0192 & False \\
+\cline{2-8}
+ & \multirow[t]{4}{*}{later-period Macro-F1 / stratified validation Macro-F1} & measured min-max, rubric fixed 1-5 & False & tree & rf & 0.1047 & False \\
+ &  & min-max for every criterion & False & tree & logreg & 0.1462 & False \\
+ &  & rank & False & tree & logreg & 0.1000 & False \\
+ &  & ratio to best & False & tree & logreg & 0.0192 & False \\
+\cline{1-8} \cline{2-8}
+\bottomrule
+\end{tabular}

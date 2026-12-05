@@ -1,0 +1,14 @@
+\begin{tabular}{lllrl}
+\toprule
+ & stratified & temporal & identical & differs\_in \\
+model &  &  &  &  \\
+\midrule
+Logistic Regression & C=100.0, class\_weight=None & C=10.0, class\_weight=None & False & C \\
+Naive Bayes & representation=bernoulli, n\_bins=3, alpha=50.0 & representation=bernoulli, n\_bins=3, alpha=1.0 & False & alpha \\
+k-NN & n\_neighbors=15, weights=distance & n\_neighbors=9, weights=distance & False & n\_neighbors \\
+Decision Tree & criterion=gini, max\_depth=20, min\_samples\_leaf=1, ccp\_alpha=0.0005 & criterion=entropy, max\_depth=20, min\_samples\_leaf=1, ccp\_alpha=0.0005 & False & criterion \\
+Random Forest & max\_depth=None, max\_features=0.3, n\_estimators=300 & max\_depth=None, max\_features=0.3, n\_estimators=400 & False & n\_estimators \\
+AdaBoost & learning\_rate=1.5, n\_estimators=1500 & learning\_rate=1.5, n\_estimators=1500 & True & (nothing) \\
+Gradient Boosting & learning\_rate=0.3, n\_estimators=600 & learning\_rate=0.1, n\_estimators=1500 & False & learning\_rate, n\_estimators \\
+\bottomrule
+\end{tabular}

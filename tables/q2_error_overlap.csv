@@ -1,0 +1,9 @@
+Logistic Regression,Naive Bayes,k-NN,validation bookings,models wrong,share_of_validation
+False,False,False,4346,0,0.6399646591076424
+False,True,False,814,1,0.11986452657929612
+False,False,True,165,1,0.02429686349580327
+True,False,False,162,1,0.02385510234133412
+True,False,True,293,2,0.04314533941982035
+False,True,True,203,2,0.02989250478574584
+True,True,False,130,2,0.019142983360329848
+True,True,True,678,3,0.09983802091002798

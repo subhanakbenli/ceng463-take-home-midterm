@@ -1,0 +1,18 @@
+row_id,selection,outcome,true,predicted,p_canceled,identical_in_train,cancel_rate_of_identical_in_train,lead_time,arrival_date_week_number,arrival_date_day_of_month,stays_in_weekend_nights,stays_in_week_nights,adults,children,babies,is_repeated_guest,previous_cancellations,previous_bookings_not_canceled,days_in_waiting_list,adr,total_of_special_requests,arrival_date_month,meal,market_segment,distribution_channel,reserved_room_type,deposit_type,customer_type,agent,company,arrival_date_year
+10560,most confident false negative (no training twin),FN,1,0,0.0,0,,194,11,14,4,14,2,0.0,0,0,0,0,50,62.0,0,March,HB,Groups,TA/TO,A,No Deposit,Transient-Party,440,,2017
+10574,most confident false negative (no training twin),FN,1,0,0.0,0,,194,11,14,4,14,1,0.0,0,0,0,0,50,44.0,0,March,HB,Groups,TA/TO,A,No Deposit,Transient-Party,440,,2017
+10576,most confident false negative (no training twin),FN,1,0,0.0,0,,159,11,14,6,15,2,0.0,0,0,0,0,0,68.4,1,March,HB,Offline TA/TO,TA/TO,E,No Deposit,Transient,75,,2017
+10597,most confident false negative (no training twin),FN,1,0,0.0,0,,30,11,18,0,1,2,0.0,0,0,0,0,0,60.0,0,March,BB,Direct,Direct,A,No Deposit,Transient,,,2017
+10713,most confident false negative (no training twin),FN,1,0,0.0,0,,0,13,28,0,1,1,0.0,0,0,0,0,0,65.0,0,March,BB,Direct,Direct,D,No Deposit,Transient,,,2017
+10724,most confident false negative (no training twin),FN,1,0,0.0,0,,0,13,29,0,1,2,0.0,0,0,0,0,0,8.0,0,March,BB,Direct,Direct,A,No Deposit,Transient,,,2017
+38191,most confident false positive (no training twin),FP,0,1,1.0,0,,300,26,1,4,6,2,0.0,0,0,0,0,0,129.26,1,July,BB,Online TA,TA/TO,E,No Deposit,Transient-Party,240,,2017
+38193,most confident false positive (no training twin),FP,0,1,1.0,0,,300,26,1,4,6,2,0.0,0,0,0,0,0,127.26,1,July,BB,Online TA,TA/TO,E,No Deposit,Transient-Party,240,,2017
+38290,most confident false positive (no training twin),FP,0,1,1.0,0,,94,28,12,0,2,2,0.0,0,0,0,0,0,173.0,0,July,BB,Online TA,TA/TO,A,No Deposit,Transient,240,,2017
+38621,most confident false positive (no training twin),FP,0,1,1.0,0,,102,29,17,2,5,2,0.0,0,0,0,0,0,150.48,0,July,BB,Online TA,TA/TO,D,No Deposit,Transient,526,,2017
+38196,most confident false positive (no training twin),FP,0,1,0.9041284297847836,0,,226,27,4,2,5,2,0.0,0,0,0,0,0,149.14,2,July,BB,Online TA,TA/TO,E,No Deposit,Transient,240,,2017
+38554,most confident false positive (no training twin),FP,0,1,0.9038000999252086,0,,77,29,19,0,3,3,1.0,0,0,0,0,0,329.0,0,July,BB,Online TA,TA/TO,H,No Deposit,Transient,240,,2017
+36115,closest to the threshold (no training twin),FP,0,1,0.5001898827575995,0,,10,18,6,2,3,2,0.0,0,0,0,0,0,94.8,1,May,BB,Online TA,TA/TO,D,No Deposit,Transient,240,,2017
+38036,closest to the threshold (no training twin),FP,0,1,0.5026131018470114,0,,288,27,3,1,4,2,0.0,1,0,0,0,0,115.68,3,July,BB,Online TA,TA/TO,A,No Deposit,Transient,240,,2017
+10763,closest to the threshold (no training twin),FN,1,0,0.4969633683840979,0,,38,14,2,2,2,2,0.0,0,0,0,0,0,70.0,0,April,BB,Online TA,TA/TO,A,No Deposit,Transient,240,,2017
+39150,closest to the threshold (no training twin),FP,0,1,0.5032104324971033,0,,1,32,8,0,1,2,2.0,0,0,0,0,0,250.0,1,August,BB,Online TA,TA/TO,G,No Deposit,Transient,240,,2017
+34203,false positive WITH an exact training twin,FP,0,1,1.0,1,1.0,115,11,13,1,2,2,0.0,0,0,0,0,0,97.33,1,March,HB,Online TA,TA/TO,D,No Deposit,Transient,240,,2017

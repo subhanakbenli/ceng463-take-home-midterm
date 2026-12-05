@@ -1,0 +1,22 @@
+\begin{tabular}{llrr}
+\toprule
+ & predicted & not canceled & canceled \\
+model & true &  &  \\
+\midrule
+\multirow[t]{2}{*}{Logistic Regression (Q2 reference)} & not canceled & 4942 & 254 \\
+ & canceled & 1009 & 586 \\
+\cline{1-4}
+\multirow[t]{2}{*}{Decision Tree} & not canceled & 4867 & 329 \\
+ & canceled & 971 & 624 \\
+\cline{1-4}
+\multirow[t]{2}{*}{Random Forest} & not canceled & 4847 & 349 \\
+ & canceled & 861 & 734 \\
+\cline{1-4}
+\multirow[t]{2}{*}{AdaBoost} & not canceled & 4915 & 281 \\
+ & canceled & 997 & 598 \\
+\cline{1-4}
+\multirow[t]{2}{*}{Gradient Boosting} & not canceled & 4799 & 397 \\
+ & canceled & 871 & 724 \\
+\cline{1-4}
+\bottomrule
+\end{tabular}

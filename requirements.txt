@@ -1,0 +1,10 @@
+# Packages of the Google Colab CPU runtime that produced the submitted results
+# (Python 3.13.18; versions recorded in results/<notebook>/manifest.json).
+# On Colab these are preinstalled; nothing needs to be installed.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+joblib==1.6.0
+threadpoolctl==3.8.0   # 3.7.0 for Q3b_regression_test_check (2 Dec)

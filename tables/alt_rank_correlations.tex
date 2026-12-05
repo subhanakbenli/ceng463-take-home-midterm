@@ -1,0 +1,17 @@
+\begin{tabular}{llrrrr}
+\toprule
+ &  & n\_models & spearman & kendall & same\_top\_model \\
+ranking_a & ranking_b &  &  &  &  \\
+\midrule
+stratified CV & temporal CV & 7 & 0.8214 & 0.7143 & True \\
+\cline{1-6}
+stratified validation & temporal validation & 7 & -0.3214 & -0.3333 & False \\
+\cline{1-6}
+stratified CV & stratified validation & 7 & 1.0000 & 1.0000 & True \\
+\cline{1-6}
+temporal CV & temporal validation & 7 & -0.3929 & -0.2381 & False \\
+\cline{1-6}
+stratified CV & temporal validation & 7 & -0.3214 & -0.3333 & False \\
+\cline{1-6}
+\bottomrule
+\end{tabular}

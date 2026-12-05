@@ -1,0 +1,65 @@
+fit,model,true,predicted,count
+primary,dummy,not canceled,not canceled,5196
+primary,dummy,not canceled,canceled,0
+primary,dummy,canceled,not canceled,1595
+primary,dummy,canceled,canceled,0
+primary,logreg,not canceled,not canceled,4912
+primary,logreg,not canceled,canceled,284
+primary,logreg,canceled,not canceled,995
+primary,logreg,canceled,canceled,600
+primary,nb,not canceled,not canceled,4009
+primary,nb,not canceled,canceled,1187
+primary,nb,canceled,not canceled,633
+primary,nb,canceled,canceled,962
+primary,knn,not canceled,not canceled,4826
+primary,knn,not canceled,canceled,370
+primary,knn,canceled,not canceled,936
+primary,knn,canceled,canceled,659
+primary,tree,not canceled,not canceled,4842
+primary,tree,not canceled,canceled,354
+primary,tree,canceled,not canceled,935
+primary,tree,canceled,canceled,660
+primary,rf,not canceled,not canceled,4831
+primary,rf,not canceled,canceled,365
+primary,rf,canceled,not canceled,823
+primary,rf,canceled,canceled,772
+primary,adaboost,not canceled,not canceled,4932
+primary,adaboost,not canceled,canceled,264
+primary,adaboost,canceled,not canceled,971
+primary,adaboost,canceled,canceled,624
+primary,gb,not canceled,not canceled,4823
+primary,gb,not canceled,canceled,373
+primary,gb,canceled,not canceled,849
+primary,gb,canceled,canceled,746
+secondary,dummy,not canceled,not canceled,5196
+secondary,dummy,not canceled,canceled,0
+secondary,dummy,canceled,not canceled,1595
+secondary,dummy,canceled,canceled,0
+secondary,logreg,not canceled,not canceled,4911
+secondary,logreg,not canceled,canceled,285
+secondary,logreg,canceled,not canceled,988
+secondary,logreg,canceled,canceled,607
+secondary,nb,not canceled,not canceled,4011
+secondary,nb,not canceled,canceled,1185
+secondary,nb,canceled,not canceled,635
+secondary,nb,canceled,canceled,960
+secondary,knn,not canceled,not canceled,4817
+secondary,knn,not canceled,canceled,379
+secondary,knn,canceled,not canceled,967
+secondary,knn,canceled,canceled,628
+secondary,tree,not canceled,not canceled,4841
+secondary,tree,not canceled,canceled,355
+secondary,tree,canceled,not canceled,930
+secondary,tree,canceled,canceled,665
+secondary,rf,not canceled,not canceled,4839
+secondary,rf,not canceled,canceled,357
+secondary,rf,canceled,not canceled,843
+secondary,rf,canceled,canceled,752
+secondary,adaboost,not canceled,not canceled,4921
+secondary,adaboost,not canceled,canceled,275
+secondary,adaboost,canceled,not canceled,971
+secondary,adaboost,canceled,canceled,624
+secondary,gb,not canceled,not canceled,4788
+secondary,gb,not canceled,canceled,408
+secondary,gb,canceled,not canceled,850
+secondary,gb,canceled,canceled,745

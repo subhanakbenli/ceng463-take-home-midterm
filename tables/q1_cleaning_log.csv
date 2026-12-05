@@ -1,0 +1,6 @@
+step,rows,cancel_rate
+raw (both hotels),119390,0.37041628277075134
+keep Resort Hotel only,40060,0.27763354967548676
+drop exact duplicate rows,33968,0.23480923221855865
+drop bookings with zero guests,33956,0.23483331370008245
+drop negative average daily rate,33955,0.23484022971580032

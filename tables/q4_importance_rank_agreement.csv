@@ -1,0 +1,5 @@
+model,spearman_rho,p_value,top5_overlap,top5_impurity,top5_permutation
+Decision Tree,0.9452932248578736,1.1006458615769428e-11,4,"lead_time, agent, total_of_special_requests, previous_cancellations, customer_type","agent, lead_time, total_of_special_requests, customer_type, deposit_type"
+Random Forest,0.5612648221343874,0.0053277407436821585,2,"lead_time, adr, agent, arrival_date_day_of_month, arrival_date_week_number","lead_time, agent, total_of_special_requests, market_segment, customer_type"
+AdaBoost,0.606524962926347,0.0021531860727752937,2,"agent, lead_time, company, adults, previous_bookings_not_canceled","agent, lead_time, total_of_special_requests, customer_type, market_segment"
+Gradient Boosting,0.7608695652173914,2.496270008933187e-05,5,"lead_time, agent, adr, total_of_special_requests, customer_type","lead_time, agent, total_of_special_requests, customer_type, adr"

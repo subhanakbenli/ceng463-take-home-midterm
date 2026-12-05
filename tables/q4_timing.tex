@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrrlr}
+\toprule
+ & model\_key & train\_time\_s & inference\_time\_s & inference\_ms\_per\_1000\_rows & estimator\_n\_jobs & library\_threads & cpu & repeats \\
+model &  &  &  &  &  &  &  &  \\
+\midrule
+Logistic Regression (Q2 reference) & logreg & 1.5653 & 0.0241 & 3.5556 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+Decision Tree & tree & 0.4253 & 0.0228 & 3.3601 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+Random Forest & rf & 17.4195 & 0.3405 & 50.1360 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+AdaBoost & adaboost & 51.4797 & 1.1239 & 165.5012 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+Gradient Boosting & gb & 45.2224 & 0.0677 & 9.9745 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+\bottomrule
+\end{tabular}

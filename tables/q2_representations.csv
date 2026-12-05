@@ -1,0 +1,7 @@
+model,estimator,numeric columns,categorical columns,columns from numeric,columns from categorical,total columns
+Majority dummy,DummyClassifier(most_frequent),ignored,ignored,14,112,126
+Logistic Regression,"LogisticRegression (L2, lbfgs)",median impute + standardise,one-hot,14,112,126
+k-NN,KNeighborsClassifier (Euclidean),median impute + standardise,one-hot,14,112,126
+Naive Bayes (gaussian),GaussianNB,median impute + standardise,one-hot (treated as Gaussian),14,112,126
+Naive Bayes (mixed),MixedNB = GaussianNB + BernoulliNB,median impute + standardise (Gaussian),one-hot (Bernoulli),14,112,126
+Naive Bayes (bernoulli),BernoulliNB,median impute + quantile bins + one-hot (Bernoulli),one-hot (Bernoulli),46,112,158

@@ -1,0 +1,23 @@
+\begin{tabular}{lllrrrrrrrrrrrrrr}
+\toprule
+ &  & detail & cv\_f1\_macro\_mean & cv\_f1\_macro\_std & cv\_accuracy\_mean & cv\_accuracy\_std & val\_accuracy & val\_f1\_macro & val\_recall\_canceled & val\_precision\_canceled & val\_recall\_not\_canceled & val\_precision\_not\_canceled & val\_FN & val\_FP & val\_roc\_auc & val\_pr\_auc \\
+model & intervention &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{5}{*}{Logistic Regression} & none & classifier fitted on 20,373 rows & 0.6919 & 0.0076 & 0.8173 & 0.0043 & 0.8137 & 0.6835 & 0.3668 & 0.6964 & 0.9509 & 0.8303 & 1010 & 255 & 0.7844 & 0.5976 \\
+ & class weights & classifier fitted on 20,373 rows & 0.6696 & 0.0089 & 0.7165 & 0.0107 & 0.7123 & 0.6624 & 0.6978 & 0.4306 & 0.7167 & 0.8854 & 482 & 1472 & 0.7839 & 0.5920 \\
+ & random over-sampling & classifier fitted on 31,178 rows & 0.6700 & 0.0101 & 0.7166 & 0.0120 & 0.7133 & 0.6637 & 0.7009 & 0.4320 & 0.7171 & 0.8865 & 477 & 1470 & 0.7838 & 0.5900 \\
+ & random under-sampling & classifier fitted on 9,568 rows & 0.6679 & 0.0115 & 0.7134 & 0.0135 & 0.7086 & 0.6604 & 0.7066 & 0.4272 & 0.7092 & 0.8873 & 468 & 1511 & 0.7823 & 0.5870 \\
+ & decision threshold & threshold = 0.40 & NaN & NaN & NaN & NaN & 0.7984 & 0.7050 & 0.5016 & 0.5822 & 0.8895 & 0.8532 & 795 & 574 & 0.7844 & 0.5976 \\
+\cline{1-17}
+\multirow[t]{4}{*}{Naive Bayes} & none & classifier fitted on 20,373 rows & 0.6699 & 0.0116 & 0.7376 & 0.0104 & 0.7313 & 0.6611 & 0.5881 & 0.4454 & 0.7752 & 0.8598 & 657 & 1168 & 0.7410 & 0.4867 \\
+ & random over-sampling & classifier fitted on 31,178 rows & 0.6327 & 0.0067 & 0.6688 & 0.0060 & 0.6612 & 0.6236 & 0.7348 & 0.3843 & 0.6386 & 0.8869 & 423 & 1878 & 0.7419 & 0.4905 \\
+ & random under-sampling & classifier fitted on 9,568 rows & 0.6225 & 0.0069 & 0.6561 & 0.0063 & 0.6517 & 0.6163 & 0.7404 & 0.3771 & 0.6245 & 0.8869 & 414 & 1951 & 0.7385 & 0.4850 \\
+ & decision threshold & threshold = 0.57 & NaN & NaN & NaN & NaN & 0.7408 & 0.6632 & 0.5549 & 0.4574 & 0.7979 & 0.8538 & 710 & 1050 & 0.7410 & 0.4867 \\
+\cline{1-17}
+\multirow[t]{4}{*}{k-NN} & none & classifier fitted on 20,373 rows & 0.6883 & 0.0062 & 0.8056 & 0.0038 & 0.8028 & 0.6838 & 0.4031 & 0.6243 & 0.9255 & 0.8348 & 952 & 387 & 0.7788 & 0.5575 \\
+ & random over-sampling & classifier fitted on 31,178 rows & 0.6524 & 0.0043 & 0.6990 & 0.0045 & 0.7021 & 0.6537 & 0.6991 & 0.4195 & 0.7030 & 0.8839 & 480 & 1543 & 0.7677 & 0.5354 \\
+ & random under-sampling & classifier fitted on 9,568 rows & 0.6424 & 0.0047 & 0.6811 & 0.0054 & 0.6899 & 0.6479 & 0.7335 & 0.4104 & 0.6765 & 0.8921 & 425 & 1681 & 0.7706 & 0.5279 \\
+ & decision threshold & threshold = 0.41 & NaN & NaN & NaN & NaN & 0.7908 & 0.6955 & 0.4928 & 0.5622 & 0.8822 & 0.8500 & 809 & 612 & 0.7788 & 0.5575 \\
+\cline{1-17}
+\bottomrule
+\end{tabular}

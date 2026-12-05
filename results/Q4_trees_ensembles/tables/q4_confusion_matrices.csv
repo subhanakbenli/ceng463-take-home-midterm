@@ -1,0 +1,11 @@
+model,true,not canceled,canceled
+Logistic Regression (Q2 reference),not canceled,4942,254
+Logistic Regression (Q2 reference),canceled,1009,586
+Decision Tree,not canceled,4867,329
+Decision Tree,canceled,971,624
+Random Forest,not canceled,4847,349
+Random Forest,canceled,861,734
+AdaBoost,not canceled,4915,281
+AdaBoost,canceled,997,598
+Gradient Boosting,not canceled,4799,397
+Gradient Boosting,canceled,871,724

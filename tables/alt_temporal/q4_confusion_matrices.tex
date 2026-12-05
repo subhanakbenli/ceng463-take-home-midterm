@@ -1,0 +1,22 @@
+\begin{tabular}{llrr}
+\toprule
+ & predicted & not canceled & canceled \\
+model & true &  &  \\
+\midrule
+\multirow[t]{2}{*}{k-NN (Q2 reference)} & not canceled & 4240 & 399 \\
+ & canceled & 1439 & 713 \\
+\cline{1-4}
+\multirow[t]{2}{*}{Decision Tree} & not canceled & 4403 & 236 \\
+ & canceled & 1419 & 733 \\
+\cline{1-4}
+\multirow[t]{2}{*}{Random Forest} & not canceled & 4418 & 221 \\
+ & canceled & 1475 & 677 \\
+\cline{1-4}
+\multirow[t]{2}{*}{AdaBoost} & not canceled & 4552 & 87 \\
+ & canceled & 1615 & 537 \\
+\cline{1-4}
+\multirow[t]{2}{*}{Gradient Boosting} & not canceled & 4356 & 283 \\
+ & canceled & 1437 & 715 \\
+\cline{1-4}
+\bottomrule
+\end{tabular}

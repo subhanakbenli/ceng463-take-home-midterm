@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw downloads are re-fetched by the notebooks; processed splits are small and kept
+data/raw/*
+!data/raw/.gitkeep
+
+# Local submission and historical material
+/report/
+/archive/
+/backups/
+/.claude/
+/colab/DRIVE_IDS.md
+/*.pdf
+/*.zip
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Personal progress page (not part of the submission)
+ILERLEME_DURUMU.html

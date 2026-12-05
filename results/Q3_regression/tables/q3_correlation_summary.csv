@@ -1,0 +1,11 @@
+,value
+kept features,100
+feature pairs,4950
+pairs with |r| > 0.90,50
+pairs with |r| > 0.95,23
+pairs with |r| > 0.99,5
+features in at least one |r| > 0.90 pair,50
+features with VIF > 10,65
+largest VIF,1154.5515472325853
+feature with the largest VIF,TotalPctDiv
+condition number of the standardised design matrix,214.57570251673224

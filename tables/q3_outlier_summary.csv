@@ -1,0 +1,9 @@
+,value
+kept features,100.0
+median share of rows outside the IQR fences,0.03804347826086957
+features with more than 5% of rows outside the fences,38.0
+features with more than 10% of rows outside the fences,16.0
+features with more than 1% of rows at exactly 1.00,62.0
+features with |skew| > 2,22.0
+target rows above the upper IQR fence,69.0
+target rows at exactly 1.00,30.0

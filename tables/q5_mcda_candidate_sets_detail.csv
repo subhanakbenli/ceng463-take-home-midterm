@@ -1,0 +1,58 @@
+candidates,size,winner,runner_up,margin,contains_baseline_winner
+"logreg, nb, knn, rf",4,rf,logreg,0.05865700558396025,False
+"logreg, nb, knn, adaboost",4,logreg,adaboost,0.1633017461511308,False
+"logreg, nb, knn, gb",4,gb,logreg,0.03169462391937372,False
+"logreg, nb, tree, rf",4,tree,rf,0.13679460480022254,True
+"logreg, nb, tree, adaboost",4,tree,logreg,0.2172728985589828,True
+"logreg, nb, tree, gb",4,tree,logreg,0.1476532696795163,True
+"logreg, nb, rf, adaboost",4,rf,logreg,0.09142850670314573,False
+"logreg, nb, rf, gb",4,rf,logreg,0.026281497348228933,False
+"logreg, nb, adaboost, gb",4,gb,logreg,0.06457705626937627,False
+"logreg, knn, tree, rf",4,tree,rf,0.06533335453597633,True
+"logreg, knn, tree, adaboost",4,tree,logreg,0.3488448854475573,True
+"logreg, knn, tree, gb",4,tree,gb,0.09592687014733547,True
+"logreg, knn, rf, adaboost",4,rf,logreg,0.17553620027934003,False
+"logreg, knn, rf, gb",4,rf,gb,0.0467010442998157,False
+"logreg, knn, adaboost, gb",4,gb,logreg,0.14898310860454334,False
+"logreg, tree, rf, adaboost",4,rf,tree,0.007929785432281622,True
+"logreg, tree, rf, gb",4,tree,rf,0.09206271507211872,True
+"logreg, tree, adaboost, gb",4,tree,gb,0.022260870167625568,True
+"logreg, rf, adaboost, gb",4,rf,gb,0.04551267794024372,False
+"nb, knn, tree, rf",4,tree,rf,0.017907437173914187,True
+"nb, knn, tree, adaboost",4,tree,knn,0.2929784807697826,True
+"nb, knn, tree, gb",4,tree,gb,0.04445152139728803,True
+"nb, knn, rf, adaboost",4,rf,nb,0.2568266821036565,False
+"nb, knn, rf, gb",4,rf,gb,0.024687294663316872,False
+"nb, knn, adaboost, gb",4,gb,nb,0.236849655219822,False
+"nb, tree, rf, adaboost",4,rf,tree,0.015042406980647627,True
+"nb, tree, rf, gb",4,tree,rf,0.055427734872417256,True
+"nb, tree, adaboost, gb",4,tree,gb,0.013799221924990945,True
+"nb, rf, adaboost, gb",4,rf,gb,0.020242543077887643,False
+"logreg, nb, knn, tree, rf",5,tree,rf,0.09413747747556367,True
+"logreg, nb, knn, tree, adaboost",5,tree,logreg,0.20448838511399203,True
+"logreg, nb, knn, tree, gb",5,tree,gb,0.11902207953336497,True
+"logreg, nb, knn, rf, adaboost",5,rf,logreg,0.09315020568374888,False
+"logreg, nb, knn, rf, gb",5,rf,gb,0.0355160137760151,False
+"logreg, nb, knn, adaboost, gb",5,gb,logreg,0.06624373686750096,False
+"logreg, nb, tree, rf, adaboost",5,tree,rf,0.06116267320014257,True
+"logreg, nb, tree, rf, gb",5,tree,rf,0.12112086698998725,True
+"logreg, nb, tree, adaboost, gb",5,tree,gb,0.08836054432392104,True
+"logreg, nb, rf, adaboost, gb",5,rf,gb,0.03118411922882791,False
+"logreg, knn, tree, rf, adaboost",5,tree,rf,0.007625728726955883,True
+"logreg, knn, tree, rf, gb",5,tree,rf,0.05929555149688448,True
+"logreg, knn, tree, adaboost, gb",5,tree,gb,0.03733298002362129,True
+"logreg, knn, rf, adaboost, gb",5,rf,gb,0.03916961637195748,False
+"logreg, tree, rf, adaboost, gb",5,rf,tree,0.007322424858208776,True
+"nb, knn, tree, rf, adaboost",5,rf,tree,0.01734742097622277,True
+"nb, knn, tree, rf, gb",5,tree,rf,0.021634020354726724,True
+"nb, knn, tree, adaboost, gb",5,tree,gb,0.01156495069560648,True
+"nb, knn, rf, adaboost, gb",5,rf,gb,0.02041041849860792,False
+"nb, tree, rf, adaboost, gb",5,rf,tree,0.0046706601866706166,True
+"logreg, nb, knn, tree, rf, adaboost",6,tree,rf,0.05888261932542671,True
+"logreg, nb, knn, tree, rf, gb",6,tree,rf,0.08809967443647182,True
+"logreg, nb, knn, tree, adaboost, gb",6,tree,gb,0.08613550883168364,True
+"logreg, nb, knn, rf, adaboost, gb",6,rf,gb,0.031239137611306256,False
+"logreg, nb, tree, rf, adaboost, gb",6,tree,rf,0.061770033774215194,True
+"logreg, knn, tree, rf, adaboost, gb",6,tree,rf,0.008233089301028507,True
+"nb, knn, tree, rf, adaboost, gb",6,rf,tree,0.006975674182245761,True
+"logreg, nb, knn, tree, rf, adaboost, gb",7,tree,rf,0.059489979899499335,True

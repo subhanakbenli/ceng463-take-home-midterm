@@ -1,0 +1,38 @@
+\begin{tabular}{lllrrrl}
+\toprule
+ & role & dtype & missing & missing\_pct & unique & values \\
+column &  &  &  &  &  &  \\
+\midrule
+is\_canceled & target & int64 & 0 & 0.00 & 2 & min 0 / median 0 / max 1 \\
+lead\_time & numeric feature & int64 & 0 & 0.00 & 412 & min 0 / median 57 / max 737 \\
+arrival\_date\_year & metadata (not a feature) & int64 & 0 & 0.00 & 3 & min 2015 / median 2016 / max 2017 \\
+arrival\_date\_month & categorical feature & object & 0 & 0.00 & 12 & most frequent: August (12.2\%) \\
+arrival\_date\_week\_number & numeric feature & int64 & 0 & 0.00 & 53 & min 1 / median 28 / max 53 \\
+arrival\_date\_day\_of\_month & numeric feature & int64 & 0 & 0.00 & 31 & min 1 / median 16 / max 31 \\
+stays\_in\_weekend\_nights & numeric feature (cautioned) & int64 & 0 & 0.00 & 16 & min 0 / median 1 / max 19 \\
+stays\_in\_week\_nights & numeric feature (cautioned) & int64 & 0 & 0.00 & 31 & min 0 / median 3 / max 50 \\
+adults & numeric feature (cautioned) & int64 & 0 & 0.00 & 14 & min 0 / median 2 / max 55 \\
+children & numeric feature (cautioned) & float64 & 0 & 0.00 & 5 & min 0 / median 0 / max 10 \\
+babies & numeric feature & int64 & 0 & 0.00 & 3 & min 0 / median 0 / max 2 \\
+meal & categorical feature (cautioned) & object & 0 & 0.00 & 5 & most frequent: BB (74.9\%) \\
+country & excluded: updated at check-in & object & 464 & 1.16 & 125 & most frequent: PRT (44.5\%) \\
+market\_segment & categorical feature & object & 0 & 0.00 & 6 & most frequent: Online TA (44.3\%) \\
+distribution\_channel & categorical feature & object & 0 & 0.00 & 4 & most frequent: TA/TO (72.2\%) \\
+is\_repeated\_guest & numeric feature & int64 & 0 & 0.00 & 2 & min 0 / median 0 / max 1 \\
+previous\_cancellations & numeric feature & int64 & 0 & 0.00 & 11 & min 0 / median 0 / max 26 \\
+previous\_bookings\_not\_canceled & numeric feature & int64 & 0 & 0.00 & 31 & min 0 / median 0 / max 30 \\
+reserved\_room\_type & categorical feature & object & 0 & 0.00 & 10 & most frequent: A (58.4\%) \\
+assigned\_room\_type & excluded: post-booking & object & 0 & 0.00 & 11 & most frequent: A (42.6\%) \\
+booking\_changes & excluded: post-booking & int64 & 0 & 0.00 & 15 & min 0 / median 0 / max 17 \\
+deposit\_type & categorical feature & object & 0 & 0.00 & 3 & most frequent: No Deposit (95.4\%) \\
+agent & categorical feature & float64 & 8209 & 20.49 & 185 & most frequent: 240 (43.7\%) \\
+company & categorical feature & float64 & 36952 & 92.24 & 235 & most frequent: 223 (25.2\%) \\
+days\_in\_waiting\_list & numeric feature & int64 & 0 & 0.00 & 44 & min 0 / median 0 / max 185 \\
+customer\_type & categorical feature & object & 0 & 0.00 & 4 & most frequent: Transient (75.4\%) \\
+adr & numeric feature & float64 & 0 & 0.00 & 5880 & min -6.38 / median 75 / max 508 \\
+required\_car\_parking\_spaces & excluded: post-booking & int64 & 0 & 0.00 & 5 & min 0 / median 0 / max 8 \\
+total\_of\_special\_requests & numeric feature & int64 & 0 & 0.00 & 6 & min 0 / median 0 / max 5 \\
+reservation\_status & excluded: target-derived & object & 0 & 0.00 & 3 & most frequent: Check-Out (72.2\%) \\
+reservation\_status\_date & excluded: target-derived & object & 0 & 0.00 & 913 & most frequent: 2017-01-19 (0.4\%) \\
+\bottomrule
+\end{tabular}

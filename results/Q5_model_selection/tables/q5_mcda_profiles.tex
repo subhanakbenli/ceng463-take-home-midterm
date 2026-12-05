@@ -1,0 +1,15 @@
+\begin{tabular}{lllllllllllll}
+\toprule
+ & winner & winner\_score & runner\_up & margin & rank\_of\_baseline\_winner & score\_logreg & score\_nb & score\_knn & score\_tree & score\_rf & score\_adaboost & score\_gb \\
+profile &  &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+baseline & tree & 0.7343 & rf & 0.0595 & 1 & 0.5843 & 0.4937 & 0.4279 & 0.7343 & 0.6748 & 0.3735 & 0.6436 \\
+performance only & rf & 1.0000 & gb & 0.0328 & 3 & 0.3825 & 0.0000 & 0.3191 & 0.5807 & 1.0000 & 0.5088 & 0.9672 \\
+equal weights & tree & 0.8099 & nb & 0.1513 & 1 & 0.6470 & 0.6586 & 0.5086 & 0.8099 & 0.5656 & 0.3355 & 0.5566 \\
+without the two cost criteria & rf & 0.7194 & tree & 0.0051 & 2 & 0.5597 & 0.4459 & 0.4199 & 0.7142 & 0.7194 & 0.4138 & 0.6713 \\
+without stability over time & rf & 0.7341 & tree & 0.0066 & 2 & 0.5336 & 0.3671 & 0.4608 & 0.7275 & 0.7341 & 0.4669 & 0.7068 \\
+stability over time at double weight & tree & 0.7388 & rf & 0.1035 & 1 & 0.6180 & 0.5781 & 0.4060 & 0.7388 & 0.6353 & 0.3112 & 0.6014 \\
+interpretability first & tree & 0.7508 & logreg & 0.0941 & 1 & 0.6567 & 0.5055 & 0.3840 & 0.7508 & 0.5542 & 0.3317 & 0.5273 \\
+cost first & tree & 0.8104 & logreg & 0.1266 & 1 & 0.6838 & 0.6468 & 0.4067 & 0.8104 & 0.5370 & 0.2246 & 0.6009 \\
+\bottomrule
+\end{tabular}

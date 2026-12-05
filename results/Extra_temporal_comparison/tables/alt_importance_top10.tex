@@ -1,0 +1,51 @@
+\begin{tabular}{lllrlr}
+\toprule
+ &  & stratified\_feature & stratified\_importance & temporal\_feature & temporal\_importance \\
+model & rank &  &  &  &  \\
+\midrule
+\multirow[t]{10}{*}{Decision Tree} & 1 & agent & 0.1157 & agent & 0.0937 \\
+ & 2 & lead\_time & 0.0714 & lead\_time & 0.0508 \\
+ & 3 & total\_of\_special\_requests & 0.0285 & customer\_type & 0.0317 \\
+ & 4 & customer\_type & 0.0180 & total\_of\_special\_requests & 0.0146 \\
+ & 5 & deposit\_type & 0.0126 & stays\_in\_weekend\_nights & 0.0089 \\
+ & 6 & previous\_cancellations & 0.0118 & deposit\_type & 0.0060 \\
+ & 7 & adr & 0.0006 & previous\_cancellations & 0.0023 \\
+ & 8 & previous\_bookings\_not\_canceled & 0.0006 & previous\_bookings\_not\_canceled & 0.0005 \\
+ & 9 & adults & 0.0004 & market\_segment & 0.0005 \\
+ & 10 & arrival\_date\_week\_number & 0.0000 & is\_repeated\_guest & 0.0001 \\
+\cline{1-6}
+\multirow[t]{10}{*}{Random Forest} & 1 & lead\_time & 0.0868 & agent & 0.0869 \\
+ & 2 & agent & 0.0855 & lead\_time & 0.0514 \\
+ & 3 & total\_of\_special\_requests & 0.0367 & market\_segment & 0.0491 \\
+ & 4 & market\_segment & 0.0328 & customer\_type & 0.0305 \\
+ & 5 & customer\_type & 0.0293 & total\_of\_special\_requests & 0.0104 \\
+ & 6 & adr & 0.0217 & deposit\_type & 0.0066 \\
+ & 7 & previous\_cancellations & 0.0164 & distribution\_channel & 0.0047 \\
+ & 8 & deposit\_type & 0.0120 & stays\_in\_weekend\_nights & 0.0046 \\
+ & 9 & arrival\_date\_week\_number & 0.0075 & children & 0.0036 \\
+ & 10 & distribution\_channel & 0.0071 & previous\_cancellations & 0.0034 \\
+\cline{1-6}
+\multirow[t]{10}{*}{AdaBoost} & 1 & agent & 0.0826 & agent & 0.0723 \\
+ & 2 & lead\_time & 0.0675 & lead\_time & 0.0426 \\
+ & 3 & total\_of\_special\_requests & 0.0268 & customer\_type & 0.0226 \\
+ & 4 & customer\_type & 0.0252 & market\_segment & 0.0119 \\
+ & 5 & market\_segment & 0.0228 & total\_of\_special\_requests & 0.0097 \\
+ & 6 & previous\_cancellations & 0.0165 & previous\_bookings\_not\_canceled & 0.0095 \\
+ & 7 & previous\_bookings\_not\_canceled & 0.0103 & deposit\_type & 0.0076 \\
+ & 8 & deposit\_type & 0.0096 & arrival\_date\_month & 0.0038 \\
+ & 9 & adr & 0.0067 & is\_repeated\_guest & 0.0033 \\
+ & 10 & is\_repeated\_guest & 0.0044 & adr & 0.0026 \\
+\cline{1-6}
+\multirow[t]{10}{*}{Gradient Boosting} & 1 & lead\_time & 0.0777 & agent & 0.0656 \\
+ & 2 & agent & 0.0773 & lead\_time & 0.0586 \\
+ & 3 & total\_of\_special\_requests & 0.0270 & market\_segment & 0.0347 \\
+ & 4 & customer\_type & 0.0224 & arrival\_date\_week\_number & 0.0277 \\
+ & 5 & adr & 0.0199 & customer\_type & 0.0236 \\
+ & 6 & market\_segment & 0.0195 & adr & 0.0207 \\
+ & 7 & previous\_cancellations & 0.0178 & total\_of\_special\_requests & 0.0189 \\
+ & 8 & distribution\_channel & 0.0130 & previous\_bookings\_not\_canceled & 0.0099 \\
+ & 9 & deposit\_type & 0.0128 & stays\_in\_weekend\_nights & 0.0077 \\
+ & 10 & previous\_bookings\_not\_canceled & 0.0094 & deposit\_type & 0.0068 \\
+\cline{1-6}
+\bottomrule
+\end{tabular}

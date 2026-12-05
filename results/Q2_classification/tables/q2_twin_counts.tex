@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & validation bookings & share of validation & cancel rate & training rows matched & error rate Logistic Regression & error rate Naive Bayes & error rate k-NN \\
+group &  &  &  &  &  &  &  \\
+\midrule
+no training twin & 6421 & 0.9455 & 0.2380 & 0 & 0.1867 & 0.2727 & 0.1997 \\
+twin(s), all kept & 293 & 0.0431 & 0.0853 & 439 & 0.0990 & 0.1399 & 0.0853 \\
+twin(s), all canceled & 46 & 0.0068 & 0.6087 & 46 & 0.4348 & 0.4348 & 0.3913 \\
+twin(s), mixed outcomes & 31 & 0.0046 & 0.4516 & 139 & 0.4839 & 0.4194 & 0.4516 \\
+any training twin & 370 & 0.0545 & 0.1811 & 624 & 0.1730 & 0.2000 & 0.1541 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,7 @@
+model,scaled,tuned hyperparameters,fixed,configurations
+Dummy (mean),False,none,defaults,1
+OLS,True,none,defaults,1
+Ridge,True,"alpha: 25 values, log-spaced from 0.01 to 1e+04",defaults,25
+Lasso,True,"alpha: 25 values, log-spaced from 3.16e-05 to 0.316",defaults,25
+Decision tree,False,"max_depth: 2, 3, 4, 5, 6, 8, 10, None; min_samples_leaf: 1, 5, 10, 20, 40",defaults,40
+Random forest,False,"max_features: 0.2, 0.33, 0.5, 1.0; min_samples_leaf: 1, 5, 10",n_estimators=300,12

@@ -1,0 +1,8 @@
+model,train_time_s,inference_time_s,inference_ms_per_1000_rows,repeats,timing_function,cpu,train_rows,inference_rows
+logreg,1.7107241459998477,0.025490289000117627,3.7535398321480824,3.0,src.evaluation.time_model (single core),AMD EPYC 7B12,20373,6791
+nb,0.235874583999248,0.03892949900000531,5.732513473715993,3.0,src.evaluation.time_model (single core),AMD EPYC 7B12,20373,6791
+knn,0.18047342499994556,1.341524374999608,197.54445221611073,3.0,src.evaluation.time_model (single core),AMD EPYC 7B12,20373,6791
+tree,0.4363455380007508,0.027292718999888166,4.018954351330904,3.0,src.evaluation.time_model (single core),AMD EPYC 7B12,20373,6791
+rf,18.46319109399974,0.3344494009998016,49.24891783239605,3.0,src.evaluation.time_model (single core),AMD EPYC 7B12,20373,6791
+adaboost,57.47460988700004,1.231540417999895,181.3489056103512,3.0,src.evaluation.time_model (single core),AMD EPYC 7B12,20373,6791
+gb,45.84193805599989,0.06898159200045484,10.157795906413613,3.0,src.evaluation.time_model (single core),AMD EPYC 7B12,20373,6791

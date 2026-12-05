@@ -1,0 +1,10 @@
+column,levels_in_train,levels_kept,levels_merged_infrequent,train_rows_missing,val_rows_with_unseen_level
+arrival_date_month,12,12,0,0,0
+meal,5,5,0,0,0
+market_segment,6,6,0,0,0
+distribution_channel,3,3,0,0,0
+reserved_room_type,9,7,2,0,0
+deposit_type,3,3,0,0,0
+customer_type,4,4,0,0,0
+agent,174,54,121,3985,2
+company,202,15,188,18871,19

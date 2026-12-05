@@ -1,0 +1,4 @@
+fixed split (notebook 01),test,train,val
+test,6791,0,0
+train,0,15243,5130
+val,0,5130,1661

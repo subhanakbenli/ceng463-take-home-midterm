@@ -1,0 +1,15 @@
+\begin{tabular}{llrrrlrr}
+\toprule
+ & rule & train\_rows & train\_share & train\_cancel\_rate & predicted & val\_rows & val\_cancel\_rate \\
+leaf &  &  &  &  &  &  &  \\
+\midrule
+10 & lead\_time > 11.5 AND agent != 240 AND previous\_cancellations <= 0.5 & 8074 & 0.3963 & 0.1502 & not canceled & 3068 & 0.2216 \\
+14 & lead\_time > 11.5 AND agent = 240 AND total\_of\_special\_requests > 0.5 & 3705 & 0.1819 & 0.3420 & not canceled & 1764 & 0.4626 \\
+6 & lead\_time <= 11.5 AND lead\_time > 1.5 AND previous\_cancellations <= 0.5 & 3342 & 0.1640 & 0.0793 & not canceled & 721 & 0.1123 \\
+3 & lead\_time <= 11.5 AND lead\_time <= 1.5 AND is\_repeated\_guest <= 0.5 & 2622 & 0.1287 & 0.0473 & not canceled & 453 & 0.0706 \\
+13 & lead\_time > 11.5 AND agent = 240 AND total\_of\_special\_requests <= 0.5 & 1877 & 0.0921 & 0.6367 & canceled & 643 & 0.8212 \\
+4 & lead\_time <= 11.5 AND lead\_time <= 1.5 AND is\_repeated\_guest > 0.5 & 529 & 0.0260 & 0.0113 & not canceled & 109 & 0.0367 \\
+11 & lead\_time > 11.5 AND agent != 240 AND previous\_cancellations > 0.5 & 162 & 0.0080 & 0.8210 & canceled & 19 & 0.4211 \\
+7 & lead\_time <= 11.5 AND lead\_time > 1.5 AND previous\_cancellations > 0.5 & 62 & 0.0030 & 0.3871 & not canceled & 14 & 0.2143 \\
+\bottomrule
+\end{tabular}

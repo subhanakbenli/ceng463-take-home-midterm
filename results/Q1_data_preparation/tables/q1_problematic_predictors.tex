@@ -1,0 +1,18 @@
+\begin{tabular}{lrrrl}
+\toprule
+ & rows & cancel\_rate\_if\_true & cancel\_rate\_otherwise & decision \\
+condition &  &  &  &  \\
+\midrule
+reservation\_status = 'Check-Out' & 15589 & 0.000 & 1.000 & excluded: target-derived \\
+required\_car\_parking\_spaces > 0 & 3266 & 0.000 & 0.280 & excluded: post-booking \\
+assigned\_room\_type ≠ reserved\_room\_type & 4234 & 0.043 & 0.285 & excluded: post-booking \\
+booking\_changes > 0 & 4257 & 0.144 & 0.259 & excluded: post-booking \\
+deposit\_type = 'Non Refund' & 103 & 0.845 & 0.232 & kept \\
+total\_of\_special\_requests > 0 & 9840 & 0.217 & 0.252 & kept \\
+previous\_cancellations > 0 & 332 & 0.654 & 0.228 & kept \\
+country = 'PRT' (the hotel's own country) & 8546 & 0.344 & 0.156 & excluded: updated at check-in \\
+country is missing & 273 & 0.051 & 0.237 & excluded: updated at check-in \\
+agent is missing & 3985 & 0.107 & 0.266 & kept ('missing' level) \\
+company is present & 1502 & 0.095 & 0.246 & kept \\
+\bottomrule
+\end{tabular}

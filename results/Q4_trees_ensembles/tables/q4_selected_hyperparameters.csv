@@ -1,0 +1,6 @@
+model,selected hyperparameters
+Logistic Regression (Q2 reference),"C=100.0, class_weight=None"
+Decision Tree,"criterion=gini, max_depth=20, min_samples_leaf=1, ccp_alpha=0.0005"
+Random Forest,"max_depth=None, max_features=0.3, n_estimators=300"
+AdaBoost,"learning_rate=1.5, n_estimators=1500"
+Gradient Boosting,"learning_rate=0.3, n_estimators=600"

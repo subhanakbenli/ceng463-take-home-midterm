@@ -1,0 +1,8 @@
+criterion,baseline_weight,grid_points_baseline_winner_wins,grid_points,lowest_weight_baseline_winner_wins,highest_weight_baseline_winner_wins,nearest_change_below,winner_below,nearest_change_above,winner_above
+performance,0.35,9,20,0.0,0.4,,no change,0.45,rf
+stability_over_time,0.2,12,20,0.05,0.6,0.0,rf,0.65,nb
+robustness_missing,0.1,6,20,0.0,0.25,,no change,0.3,rf
+interpretability,0.15,19,20,0.05,0.95,0.0,rf,,no change
+implementation_simplicity,0.1,20,20,0.0,0.95,,no change,,no change
+inference_cost,0.05,19,20,0.0,0.9,,no change,0.95,logreg
+training_cost,0.05,14,20,0.0,0.65,,no change,0.7,knn

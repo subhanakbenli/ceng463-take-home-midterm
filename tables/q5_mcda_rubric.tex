@@ -1,0 +1,14 @@
+\begin{tabular}{llllll}
+\toprule
+ & basis & interpretability & interpretability\_reason & implementation\_simplicity & implementation\_simplicity\_reason \\
+model &  &  &  &  &  \\
+\midrule
+logreg & judgement (ordinal 1-5, 5 = best) & 4 & one signed coefficient per input column gives a global, additive explanation; many one-hot columns to read & 5 & standard library estimator with standard scaling and one-hot encoding; two hyperparameters \\
+nb & judgement (ordinal 1-5, 5 = best) & 3 & per-feature class-conditional probabilities can be read, but the independence assumption distorts the combined posterior & 3 & standard library estimator, but needs the project's own quantile-binning transformer \\
+knn & judgement (ordinal 1-5, 5 = best) & 2 & a prediction can only be explained by listing its neighbours; there is no global model & 4 & standard library estimator; the scaled training set must be stored and shipped with the model \\
+tree & judgement (ordinal 1-5, 5 = best) & 4 & a single set of if-then rules with 25 leaves (between 20 and 100): each path is readable but not the whole tree & 5 & standard library estimator; no scaling needed \\
+rf & judgement (ordinal 1-5, 5 = best) & 2 & hundreds of deep trees are averaged; only summary tools such as feature importance are available & 4 & standard library estimator with few sensitive hyperparameters; large model file \\
+adaboost & judgement (ordinal 1-5, 5 = best) & 2 & weighted vote of many small trees; only summary tools are available & 4 & standard library booster with a configured base tree; two interacting hyperparameters \\
+gb & judgement (ordinal 1-5, 5 = best) & 2 & sum of many sequentially fitted trees; only summary tools are available & 3 & standard library estimator, but learning rate, number of trees and depth interact and must be tuned together \\
+\bottomrule
+\end{tabular}

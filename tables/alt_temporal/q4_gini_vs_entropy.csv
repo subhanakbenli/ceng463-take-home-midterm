@@ -1,0 +1,19 @@
+,gini,entropy
+best_cv_f1_macro_mean,0.696706104349358,0.697347560524543
+best_cv_f1_macro_std,0.005896349122210905,0.009182588041425715
+best_other_settings,"max_depth=7, min_samples_leaf=1, ccp_alpha=0.0001","max_depth=20, min_samples_leaf=1, ccp_alpha=0.0005"
+grid_mean_cv_f1_macro,0.6813846327321826,0.6798776048443762
+grid_settings_won,67,73
+grid_settings_tied,0,0
+grid_settings_total,140,140
+grid_max_gain_over_other,0.018154288241636007,0.006989449764106093
+selected_cv_f1_macro_mean,0.6913381687648321,0.697347560524543
+selected_cv_f1_macro_std,0.010921283096860706,0.009182588041425714
+selected_cv_accuracy_mean,0.8343395044438623,0.8326709975875746
+selected_cv_roc_auc_mean,0.795869548391287,0.8093826780142918
+selected_val_f1_macro,0.662693985570268,0.6557572853945144
+selected_val_accuracy,0.7573258724782801,0.7562950964511854
+selected_val_roc_auc,0.7966173027131376,0.7947030229403047
+selected_leaves,25,51
+selected_depth,10,13
+selected_train_time_s,0.41221201099961036,0.3883755430006204

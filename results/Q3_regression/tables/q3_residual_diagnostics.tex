@@ -1,0 +1,19 @@
+\begin{tabular}{lrrrrr}
+\toprule
+ & OLS & Ridge & Lasso & Decision tree & Random forest \\
+\midrule
+mean\_residual & 0.0089 & 0.0054 & 0.0071 & 0.0011 & 0.0036 \\
+residual\_skewness & 0.7596 & 0.9536 & 0.8976 & 0.7761 & 1.1475 \\
+spearman\_abs\_residual\_vs\_predicted & 0.4525 & 0.4752 & 0.4725 & 0.4847 & 0.4886 \\
+predictions\_below\_0 & 16.0000 & 11.0000 & 11.0000 & 0.0000 & 0.0000 \\
+predictions\_above\_1 & 0.0000 & 1.0000 & 0.0000 & 0.0000 & 0.0000 \\
+min\_prediction & -0.1218 & -0.0301 & -0.0348 & 0.0440 & 0.0352 \\
+max\_prediction & 0.9787 & 1.0109 & 0.9634 & 0.8311 & 0.8363 \\
+val\_rmse & 0.1347 & 0.1343 & 0.1338 & 0.1515 & 0.1328 \\
+val\_rmse\_clipped\_to\_0\_1 & 0.1340 & 0.1342 & 0.1336 & 0.1515 & 0.1328 \\
+rows\_with\_actual\_1.00 & 5.0000 & 5.0000 & 5.0000 & 5.0000 & 5.0000 \\
+mean\_residual\_when\_actual\_1.00 & 0.1886 & 0.2011 & 0.2061 & 0.3038 & 0.2562 \\
+mean\_residual\_actual\_top\_decile & 0.2412 & 0.2511 & 0.2501 & 0.2643 & 0.2516 \\
+mean\_residual\_actual\_bottom\_half & -0.0268 & -0.0382 & -0.0351 & -0.0550 & -0.0458 \\
+\bottomrule
+\end{tabular}

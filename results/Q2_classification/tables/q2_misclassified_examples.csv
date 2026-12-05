@@ -1,0 +1,21 @@
+row_id,selection,outcome,true,predicted,p_canceled,identical_in_train,cancel_rate_of_identical_in_train,lead_time,arrival_date_week_number,arrival_date_day_of_month,stays_in_weekend_nights,stays_in_week_nights,adults,children,babies,is_repeated_guest,previous_cancellations,previous_bookings_not_canceled,days_in_waiting_list,adr,total_of_special_requests,arrival_date_month,meal,market_segment,distribution_channel,reserved_room_type,deposit_type,customer_type,agent,company,arrival_date_year
+17791,most confident false negative (no training twin),FN,1,0,5.6023495551320745e-05,0,,0,9,27,1,1,1,0.0,0,1,0,10,0,35.0,0,February,BB,Corporate,Corporate,A,No Deposit,Transient,,380,2017
+32349,most confident false negative (no training twin),FN,1,0,0.0002065041751626921,0,,0,7,17,0,1,1,0.0,0,1,0,1,0,35.0,0,February,BB,Corporate,Direct,A,No Deposit,Transient,,195,2017
+3835,most confident false negative (no training twin),FN,1,0,0.001255449100631326,0,,3,4,21,0,1,1,0.0,0,0,0,0,0,30.0,0,January,BB,Corporate,Corporate,A,No Deposit,Transient,,47,2016
+9111,most confident false negative (no training twin),FN,1,0,0.0016417579335524018,0,,79,44,28,0,1,2,0.0,0,0,0,0,0,0.0,1,October,BB,Complementary,TA/TO,F,No Deposit,Transient,127,,2016
+26149,most confident false negative (no training twin),FN,1,0,0.0018669919779104665,0,,1,18,5,0,1,1,0.0,0,1,0,2,0,85.0,2,May,BB,Direct,Direct,D,No Deposit,Transient,,,2017
+4375,most confident false negative (no training twin),FN,1,0,0.002530207105459908,0,,15,11,9,0,3,2,0.0,0,0,0,0,0,59.0,0,March,BB,Groups,TA/TO,A,No Deposit,Transient-Party,115,,2016
+14383,most confident false positive (no training twin),FP,0,1,0.9629053608199357,0,,18,5,30,1,1,1,0.0,0,0,2,2,0,53.0,1,January,BB,Online TA,TA/TO,A,No Deposit,Transient-Party,240,268,2017
+13951,most confident false positive (no training twin),FP,0,1,0.9100919392950837,0,,4,44,30,0,2,2,0.0,0,0,2,2,0,40.0,2,October,BB,Corporate,Corporate,A,No Deposit,Transient,,135,2015
+38225,most confident false positive (no training twin),FP,0,1,0.8562881345927065,0,,335,28,10,1,1,2,2.0,0,0,0,0,0,228.0,0,July,BB,Online TA,TA/TO,G,No Deposit,Transient,240,,2017
+39286,most confident false positive (no training twin),FP,0,1,0.8351656649426854,0,,327,31,4,2,7,2,0.0,0,0,0,0,0,174.8,1,August,BB,Online TA,TA/TO,E,No Deposit,Transient,240,,2017
+13989,most confident false positive (no training twin),FP,0,1,0.8303093943458872,0,,11,44,24,1,3,1,0.0,0,0,1,0,0,52.0,0,October,BB,Corporate,Direct,A,No Deposit,Transient,,39,2016
+37737,most confident false positive (no training twin),FP,0,1,0.8236400490120767,0,,325,24,17,4,7,2,0.0,0,0,0,0,0,74.25,1,June,BB,Online TA,TA/TO,A,No Deposit,Transient,240,,2017
+26399,closest to the threshold (no training twin),FP,0,1,0.5000342524742787,0,,112,31,30,0,0,2,2.0,0,0,0,0,0,0.0,0,July,HB,Online TA,TA/TO,G,No Deposit,Transient,240,,2016
+20559,closest to the threshold (no training twin),FP,0,1,0.5006410630682153,0,,92,5,28,2,4,2,0.0,0,0,0,0,0,61.2,0,January,BB,Online TA,TA/TO,E,No Deposit,Transient,240,,2016
+147,closest to the threshold (no training twin),FP,0,1,0.5013090829426892,0,,90,28,5,2,4,2,0.0,0,0,0,0,0,82.0,0,July,BB,Online TA,TA/TO,A,No Deposit,Transient,240,,2015
+38800,closest to the threshold (no training twin),FP,0,1,0.5015003613161422,0,,149,30,26,0,4,2,2.0,0,0,0,0,0,211.25,0,July,BB,Direct,Direct,C,No Deposit,Transient,250,,2017
+4384,false negative WITH an exact training twin,FN,1,0,0.03893709115258821,6,0.16666666666666666,46,11,11,0,1,1,0.0,0,0,0,0,0,25.0,0,March,BB,Offline TA/TO,TA/TO,A,No Deposit,Transient-Party,375,,2016
+3776,false negative WITH an exact training twin,FN,1,0,0.04345111961365416,1,0.0,5,2,4,1,3,1,0.0,0,0,0,0,0,61.0,0,January,HB,Groups,Corporate,A,No Deposit,Transient-Party,,174,2016
+28118,false positive WITH an exact training twin,FP,0,1,0.7724766025255815,1,0.0,280,38,15,2,4,2,0.0,0,0,0,0,0,125.83,0,September,HB,Online TA,TA/TO,D,No Deposit,Transient,240,,2016
+4827,false positive WITH an exact training twin,FP,0,1,0.7296980470115338,3,0.6666666666666666,171,15,4,1,1,2,0.0,0,0,0,0,0,85.0,0,April,HB,Groups,TA/TO,A,Non Refund,Transient-Party,298,,2016

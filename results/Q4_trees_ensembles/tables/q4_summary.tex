@@ -1,0 +1,12 @@
+\begin{tabular}{lllllllll}
+\toprule
+ & cv\_f1\_macro\_mean & cv\_f1\_macro\_std & val\_f1\_macro & val\_accuracy & train\_time\_s & inference\_ms\_per\_1000\_rows & top3\_permutation\_val & top3\_impurity\_train \\
+model &  &  &  &  &  &  &  &  \\
+\midrule
+Logistic Regression (Q2 reference) & 0.6919 & 0.0076 & 0.6840 & 0.8140 & 1.5653 & 3.5556 & arrival\_date\_month, arrival\_date\_week\_number, agent & not available \\
+Decision Tree & 0.7033 & 0.0082 & 0.6860 & 0.8086 & 0.4253 & 3.3601 & agent, lead\_time, total\_of\_special\_requests & lead\_time, agent, total\_of\_special\_requests \\
+Random Forest & 0.7274 & 0.0065 & 0.7186 & 0.8218 & 17.4195 & 50.1360 & lead\_time, agent, total\_of\_special\_requests & lead\_time, adr, agent \\
+AdaBoost & 0.6992 & 0.0041 & 0.6842 & 0.8118 & 51.4797 & 165.5012 & agent, lead\_time, total\_of\_special\_requests & agent, lead\_time, company \\
+Gradient Boosting & 0.7255 & 0.0090 & 0.7082 & 0.8133 & 45.2224 & 9.9745 & lead\_time, agent, total\_of\_special\_requests & lead\_time, agent, adr \\
+\bottomrule
+\end{tabular}

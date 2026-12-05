@@ -1,0 +1,5 @@
+model,validation scores exactly 0.5,predictions that would differ under the rule score >= 0.5
+Majority dummy,0,0
+Logistic Regression,0,0
+Naive Bayes,0,0
+k-NN,9,9

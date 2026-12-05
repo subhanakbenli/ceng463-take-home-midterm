@@ -1,0 +1,7 @@
+model,selected hyperparameters
+Dummy (mean),none
+OLS,none
+Ridge,alpha=177.8
+Lasso,alpha=0.001
+Decision tree,"max_depth=4, min_samples_leaf=40"
+Random forest,"n_estimators=300, max_features=0.2, min_samples_leaf=5"

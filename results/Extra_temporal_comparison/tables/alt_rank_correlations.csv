@@ -1,0 +1,6 @@
+ranking_a,ranking_b,n_models,spearman,kendall,same_top_model
+stratified CV,temporal CV,7,0.8214285714285715,0.7142857142857143,True
+stratified validation,temporal validation,7,-0.3214285714285715,-0.33333333333333337,False
+stratified CV,stratified validation,7,1.0,1.0,True
+temporal CV,temporal validation,7,-0.39285714285714296,-0.23809523809523814,False
+stratified CV,temporal validation,7,-0.3214285714285715,-0.33333333333333337,False

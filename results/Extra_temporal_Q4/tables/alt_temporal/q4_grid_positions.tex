@@ -1,0 +1,22 @@
+\begin{tabular}{lllll}
+\toprule
+ &  & selected & grid & position\_in\_grid \\
+model & hyperparameter &  &  &  \\
+\midrule
+\multirow[t]{4}{*}{Decision Tree} & criterion & entropy & gini, entropy & categorical \\
+ & max\_depth & 20 & 3, 5, 7, 10, 15, 20, none & last \\
+ & min\_samples\_leaf & 1 & 1, 5, 20, 50 & lowest possible \\
+ & ccp\_alpha & 0.0005 & 0.0, 0.0001, 0.0005, 0.001, 0.002 & interior \\
+\cline{1-5}
+\multirow[t]{3}{*}{Random Forest} & max\_depth & none & 5, 10, 20, 30, none & unbounded \\
+ & max\_features & 0.3 & log2, sqrt, 0.3, 0.5 & interior \\
+ & n\_estimators & 400 & 25, 50, 100, 200, 300, 400, 500 & interior \\
+\cline{1-5}
+\multirow[t]{2}{*}{AdaBoost} & learning\_rate & 1.5 & 0.1, 0.3, 1.0, 1.5, 2.0 & interior \\
+ & n\_estimators & 1500 & 25, 50, 100, 200, 300, 400, 600, 800, 1000, 1500 & last \\
+\cline{1-5}
+\multirow[t]{2}{*}{Gradient Boosting} & learning\_rate & 0.1 & 0.03, 0.1, 0.3, 0.6 & interior \\
+ & n\_estimators & 1500 & 25, 50, 100, 200, 300, 400, 600, 800, 1000, 1500 & last \\
+\cline{1-5}
+\bottomrule
+\end{tabular}

@@ -1,0 +1,12 @@
+\begin{tabular}{lllllllll}
+\toprule
+ & cv\_f1\_macro\_mean & cv\_f1\_macro\_std & val\_f1\_macro & val\_accuracy & train\_time\_s & inference\_ms\_per\_1000\_rows & top3\_permutation\_val & top3\_impurity\_train \\
+model &  &  &  &  &  &  &  &  \\
+\midrule
+k-NN (Q2 reference) & 0.6732 & 0.0082 & 0.6294 & 0.7293 & 0.1683 & 184.6014 & lead\_time, total\_of\_special\_requests, agent & not available \\
+Decision Tree & 0.6973 & 0.0092 & 0.6558 & 0.7563 & 0.3834 & 3.0765 & agent, lead\_time, customer\_type & lead\_time, agent, total\_of\_special\_requests \\
+Random Forest & 0.7145 & 0.0056 & 0.6415 & 0.7503 & 21.5762 & 51.9916 & agent, lead\_time, market\_segment & lead\_time, adr, arrival\_date\_day\_of\_month \\
+AdaBoost & 0.6703 & 0.0088 & 0.6147 & 0.7494 & 44.5187 & 146.9370 & agent, lead\_time, customer\_type & agent, lead\_time, company \\
+Gradient Boosting & 0.7114 & 0.0053 & 0.6445 & 0.7467 & 88.5344 & 17.3504 & agent, lead\_time, market\_segment & lead\_time, agent, adr \\
+\bottomrule
+\end{tabular}

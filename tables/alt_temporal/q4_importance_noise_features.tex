@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+ &  & impurity\_train & impurity\_rank & n\_features & real\_features\_ranked\_below & permutation\_train\_mean & permutation\_val\_mean & permutation\_val\_std \\
+model & feature &  &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{2}{*}{Decision Tree (fully grown)} & noise\_numeric & 0.1097 & 3 & 25 & 22 & 0.1397 & -0.0011 & 0.0019 \\
+ & noise\_category & 0.1615 & 1 & 25 & 23 & 0.0844 & 0.0031 & 0.0016 \\
+\cline{1-9}
+\multirow[t]{2}{*}{Decision Tree (selected)} & noise\_numeric & 0.0036 & 15 & 25 & 9 & 0.0016 & -0.0001 & 0.0003 \\
+ & noise\_category & 0.0000 & 21 & 25 & 0 & 0.0000 & 0.0000 & 0.0000 \\
+\cline{1-9}
+\multirow[t]{2}{*}{Random Forest (selected)} & noise\_numeric & 0.0737 & 4 & 25 & 21 & 0.0427 & -0.0026 & 0.0018 \\
+ & noise\_category & 0.2180 & 1 & 25 & 23 & 0.1103 & -0.0001 & 0.0016 \\
+\cline{1-9}
+\bottomrule
+\end{tabular}

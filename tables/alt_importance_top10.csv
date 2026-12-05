@@ -1,0 +1,41 @@
+model,rank,stratified_feature,stratified_importance,temporal_feature,temporal_importance
+Decision Tree,1,agent,0.1156653231343373,agent,0.0937159515912434
+Decision Tree,2,lead_time,0.0713805225159934,lead_time,0.0508386273781088
+Decision Tree,3,total_of_special_requests,0.0284591867894283,customer_type,0.03169242320153
+Decision Tree,4,customer_type,0.0179919000709794,total_of_special_requests,0.014627109714532
+Decision Tree,5,deposit_type,0.0126079360145412,stays_in_weekend_nights,0.0088900776898256
+Decision Tree,6,previous_cancellations,0.0118425123238067,deposit_type,0.005994442058438
+Decision Tree,7,adr,0.0005997705820671,previous_cancellations,0.002267963133841
+Decision Tree,8,previous_bookings_not_canceled,0.0005970231824238,previous_bookings_not_canceled,0.0005158736978046
+Decision Tree,9,adults,0.0003511046858991,market_segment,0.0004683378965998
+Decision Tree,10,arrival_date_week_number,0.0,is_repeated_guest,6.529184863741655e-05
+Random Forest,1,lead_time,0.0868350666938631,agent,0.0869053135378639
+Random Forest,2,agent,0.0855450963848498,lead_time,0.0514434819872938
+Random Forest,3,total_of_special_requests,0.0366685193544775,market_segment,0.049113663743527
+Random Forest,4,market_segment,0.0327524340930989,customer_type,0.0304698866273596
+Random Forest,5,customer_type,0.0292956724881388,total_of_special_requests,0.0103709724277572
+Random Forest,6,adr,0.0216739037198724,deposit_type,0.0066303186623638
+Random Forest,7,previous_cancellations,0.0163964320747137,distribution_channel,0.0046665070299405
+Random Forest,8,deposit_type,0.0120372310342951,stays_in_weekend_nights,0.0045502215501263
+Random Forest,9,arrival_date_week_number,0.007498977492886,children,0.0035566861161301
+Random Forest,10,distribution_channel,0.0070542550343673,previous_cancellations,0.0033913656989337
+AdaBoost,1,agent,0.082619593600956,agent,0.0722887264857395
+AdaBoost,2,lead_time,0.0674528995378989,lead_time,0.0425784709381436
+AdaBoost,3,total_of_special_requests,0.0267553978065555,customer_type,0.0226314615451707
+AdaBoost,4,customer_type,0.0251530585181124,market_segment,0.0119496113999067
+AdaBoost,5,market_segment,0.0227970453334578,total_of_special_requests,0.0097001755696953
+AdaBoost,6,previous_cancellations,0.0164765765790398,previous_bookings_not_canceled,0.0095444927952065
+AdaBoost,7,previous_bookings_not_canceled,0.0103222651907349,deposit_type,0.0075614667948441
+AdaBoost,8,deposit_type,0.0096099723727533,arrival_date_month,0.0037746567410477
+AdaBoost,9,adr,0.0066824444116841,is_repeated_guest,0.0032727534728318
+AdaBoost,10,is_repeated_guest,0.0043576287821885,adr,0.0025543518934863
+Gradient Boosting,1,lead_time,0.0776773792211622,agent,0.0656295756359342
+Gradient Boosting,2,agent,0.077314286171206,lead_time,0.0585987695297065
+Gradient Boosting,3,total_of_special_requests,0.0269547720783153,market_segment,0.0347457132863274
+Gradient Boosting,4,customer_type,0.0223946090392062,arrival_date_week_number,0.0277388443274247
+Gradient Boosting,5,adr,0.0198509893088476,customer_type,0.0236400432152011
+Gradient Boosting,6,market_segment,0.0194991474744604,adr,0.0207041703872117
+Gradient Boosting,7,previous_cancellations,0.0178479875937429,total_of_special_requests,0.018922769949819
+Gradient Boosting,8,distribution_channel,0.0129792601144148,previous_bookings_not_canceled,0.009936720363516
+Gradient Boosting,9,deposit_type,0.0127751552950329,stays_in_weekend_nights,0.0077285069411838
+Gradient Boosting,10,previous_bookings_not_canceled,0.009422542446212,deposit_type,0.0068361208547752

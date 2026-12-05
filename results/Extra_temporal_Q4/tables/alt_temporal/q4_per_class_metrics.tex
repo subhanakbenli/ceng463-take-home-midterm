@@ -1,0 +1,22 @@
+\begin{tabular}{llrrr}
+\toprule
+ &  & precision & recall & f1 \\
+model & class &  &  &  \\
+\midrule
+\multirow[t]{2}{*}{k-NN (Q2 reference)} & not canceled & 0.7466 & 0.9140 & 0.8219 \\
+ & canceled & 0.6412 & 0.3313 & 0.4369 \\
+\cline{1-5}
+\multirow[t]{2}{*}{Decision Tree} & not canceled & 0.7563 & 0.9491 & 0.8418 \\
+ & canceled & 0.7564 & 0.3406 & 0.4697 \\
+\cline{1-5}
+\multirow[t]{2}{*}{Random Forest} & not canceled & 0.7497 & 0.9524 & 0.8390 \\
+ & canceled & 0.7539 & 0.3146 & 0.4439 \\
+\cline{1-5}
+\multirow[t]{2}{*}{AdaBoost} & not canceled & 0.7381 & 0.9812 & 0.8425 \\
+ & canceled & 0.8606 & 0.2495 & 0.3869 \\
+\cline{1-5}
+\multirow[t]{2}{*}{Gradient Boosting} & not canceled & 0.7519 & 0.9390 & 0.8351 \\
+ & canceled & 0.7164 & 0.3322 & 0.4540 \\
+\cline{1-5}
+\bottomrule
+\end{tabular}

@@ -1,0 +1,6 @@
+group,validation bookings,share of validation,cancel rate,training rows matched,error rate Logistic Regression,error rate Naive Bayes,error rate k-NN
+no training twin,6790,0.9998527462818436,0.3169366715758468,0,0.23843888070692196,0.32032400589101623,0.27054491899852723
+"twin(s), all kept",0,0.0,,0,,,
+"twin(s), all canceled",1,0.00014725371815638345,0.0,1,0.0,1.0,1.0
+"twin(s), mixed outcomes",0,0.0,,0,,,
+any training twin,1,0.00014725371815638345,0.0,1,0.0,1.0,1.0

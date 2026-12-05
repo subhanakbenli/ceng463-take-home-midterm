@@ -1,0 +1,8 @@
+,value
+"Share of canceled bookings, training partition",0.2348205958867128
+"Share of canceled bookings, validation partition",0.2348696804594316
+Accuracy of always predicting 'not canceled' (validation),0.7651303195405684
+Macro-F1 of always predicting 'not canceled' (validation),0.4334695920580629
+"Recall of canceled, majority dummy (validation)",0.0
+ROC-AUC of a constant score,0.5
+PR-AUC of a constant score (= prevalence),0.2348696804594316

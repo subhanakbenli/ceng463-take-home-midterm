@@ -1,0 +1,28 @@
+{
+  "notebook": "Q3b_regression_test_check.ipynb",
+  "split_scheme": "stratified",
+  "started_utc": "2026-12-02T13:23:32+00:00",
+  "finished_utc": "2026-12-02T13:24:16+00:00",
+  "wall_time_minutes": 0.7,
+  "runtime": {
+    "platform": "Google Colab",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "vcpus": 8,
+    "ram_gb": 51.0,
+    "python": "3.13.18",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.7.0"
+    }
+  },
+  "files": [
+    "tables/q3_test_check.csv",
+    "tables/q3_test_check.tex",
+    "tables/q3_test_check_run.json"
+  ]
+}

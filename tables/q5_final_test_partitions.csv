@@ -1,0 +1,4 @@
+,rows,cancel_rate
+primary fit (train + validation),27164,0.2348328670298925
+secondary fit (train only),20373,0.2348205958867128
+evaluation (test),6791,0.2348696804594316

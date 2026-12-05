@@ -1,0 +1,9 @@
+leaf,rule,train_rows,train_share,train_cancel_rate,predicted,val_rows,val_cancel_rate
+10,lead_time > 11.5 AND agent != 240 AND previous_cancellations <= 0.5,8074,0.39630884013154666,0.15023532325984643,not canceled,3068,0.22164276401564537
+14,lead_time > 11.5 AND agent = 240 AND total_of_special_requests > 0.5,3705,0.18185834192313355,0.341970310391363,not canceled,1764,0.46258503401360546
+6,lead_time <= 11.5 AND lead_time > 1.5 AND previous_cancellations <= 0.5,3342,0.16404064202621116,0.07929383602633154,not canceled,721,0.11234396671289876
+3,lead_time <= 11.5 AND lead_time <= 1.5 AND is_repeated_guest <= 0.5,2622,0.12869974966867914,0.04729214340198322,not canceled,453,0.0706401766004415
+13,lead_time > 11.5 AND agent = 240 AND total_of_special_requests <= 0.5,1877,0.09213174299317724,0.6366542354821524,canceled,643,0.8211508553654744
+4,lead_time <= 11.5 AND lead_time <= 1.5 AND is_repeated_guest > 0.5,529,0.02596573896824228,0.011342155009451797,not canceled,109,0.03669724770642202
+11,lead_time > 11.5 AND agent != 240 AND previous_cancellations > 0.5,162,0.007951700780444706,0.8209876543209876,canceled,19,0.42105263157894735
+7,lead_time <= 11.5 AND lead_time > 1.5 AND previous_cancellations > 0.5,62,0.0030432435085652578,0.3870967741935484,not canceled,14,0.21428571428571427

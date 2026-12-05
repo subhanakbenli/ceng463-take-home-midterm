@@ -1,0 +1,14 @@
+\begin{tabular}{lllllrl}
+\toprule
+ & unit & higher\_is\_better & log & kind & baseline\_weight & normalisation \\
+criterion &  &  &  &  &  &  \\
+\midrule
+performance & mean CV Macro-F1 & True & False & measured & 0.3500 & min-max across candidates, 1 = best \\
+stability\_over\_time & Macro-F1 on the later period (fitted on the earlier period) & True & False & measured & 0.2000 & min-max across candidates, 1 = best \\
+robustness\_missing & mean validation Macro-F1 under missing values (5\%-40\% of cells, 10 seeds) & True & False & measured & 0.1000 & min-max across candidates, 1 = best \\
+interpretability & rubric score 1-5 & True & False & judged & 0.1500 & fixed scale, (score - 1) / 4 \\
+implementation\_simplicity & rubric score 1-5 & True & False & judged & 0.1000 & fixed scale, (score - 1) / 4 \\
+inference\_cost & ms per 1,000 bookings, one core & False & True & measured & 0.0500 & min-max of log10 across candidates, 1 = best \\
+training\_cost & seconds, one core & False & True & measured & 0.0500 & min-max of log10 across candidates, 1 = best \\
+\bottomrule
+\end{tabular}

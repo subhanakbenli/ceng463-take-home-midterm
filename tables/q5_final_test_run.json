@@ -1,0 +1,19 @@
+{
+  "dry_run": false,
+  "started_at": "2026-12-04T20:12:18",
+  "scheme": "stratified",
+  "seed": 42,
+  "frozen_at": "2026-12-03T18:53:37",
+  "selected_model": "tree",
+  "decision_sha256": "e6734acae20c2e09c4ea90c72554875eda58d54e4e3a63992823dacd0e9641aa",
+  "params_sha256": "e52dae6be953465caabb4a671da118c988e34ec15406eefecdf061d5bc9feaa6",
+  "params_match_q2_q4_configs": true,
+  "python": "3.13.18",
+  "scikit_learn": "1.6.1",
+  "completed_at": "2026-12-04T20:16:39",
+  "evaluated_on": "test",
+  "n_evaluation_rows": 6791,
+  "n_resamples": 5000,
+  "highest_macro_f1_on_evaluation_rows": "rf",
+  "selection_changed_by_this_run": false
+}

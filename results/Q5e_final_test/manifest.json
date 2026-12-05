@@ -1,0 +1,59 @@
+{
+  "notebook": "Q5e_final_test.ipynb",
+  "split_scheme": "stratified",
+  "started_utc": "2026-12-04T20:11:52+00:00",
+  "finished_utc": "2026-12-04T20:16:47+00:00",
+  "wall_time_minutes": 4.9,
+  "runtime": {
+    "platform": "Google Colab",
+    "cpu": "AMD EPYC 7B12",
+    "vcpus": 8,
+    "ram_gb": 51.0,
+    "python": "3.13.18",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.8.0"
+    }
+  },
+  "executed_notebook": {
+    "saved": true,
+    "path": "results/Q5e_final_test/Q5e_final_test.ipynb",
+    "code_cells": 12,
+    "code_cells_with_outputs": 11,
+    "error": null
+  },
+  "files": [
+    "tables/q5_final_test_confusion_matrices.csv",
+    "tables/q5_final_test_confusion_matrices.tex",
+    "tables/q5_final_test_generalisation.csv",
+    "tables/q5_final_test_generalisation.tex",
+    "tables/q5_final_test_intervals.csv",
+    "tables/q5_final_test_intervals.tex",
+    "tables/q5_final_test_metrics.csv",
+    "tables/q5_final_test_metrics.tex",
+    "tables/q5_final_test_paired_vs_selected.csv",
+    "tables/q5_final_test_paired_vs_selected.tex",
+    "tables/q5_final_test_partitions.csv",
+    "tables/q5_final_test_partitions.tex",
+    "tables/q5_final_test_per_class.csv",
+    "tables/q5_final_test_per_class.tex",
+    "tables/q5_final_test_rank_agreement.csv",
+    "tables/q5_final_test_rank_agreement.tex",
+    "tables/q5_final_test_ranks.csv",
+    "tables/q5_final_test_ranks.tex",
+    "tables/q5_final_test_run.json",
+    "tables/q5_final_test_selected_model.csv",
+    "tables/q5_final_test_selected_model.tex",
+    "figures/q5_final_test_confusion_matrices.pdf",
+    "figures/q5_final_test_confusion_matrices.png",
+    "figures/q5_final_test_macro_f1.pdf",
+    "figures/q5_final_test_macro_f1.png",
+    "figures/q5_final_test_roc_pr_curves.pdf",
+    "figures/q5_final_test_roc_pr_curves.png"
+  ]
+}

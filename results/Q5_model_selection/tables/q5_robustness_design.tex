@@ -1,0 +1,9 @@
+\begin{tabular}{lllrrl}
+\toprule
+ & corruption & severities & seeds & evaluation\_rows & share\_of\_cells\_nan\_by\_severity \\
+scenario &  &  &  &  &  \\
+\midrule
+missing & cells of the raw validation feature frame set to NaN (all features) & 0\%, 5\%, 10\%, 20\%, 40\% & 10 & 6791 & 0.049, 0.096, 0.144, 0.239, 0.429 \\
+noise & Gaussian noise on numeric features, sd = severity x training sd & 0, 0.1, 0.25, 0.5, 1 & 10 & 6791 & unchanged \\
+\bottomrule
+\end{tabular}

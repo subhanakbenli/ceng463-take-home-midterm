@@ -1,0 +1,228 @@
+table,status,max_abs_diff,timing_or_clock
+tables/alt_booking_dates.csv,identical,0.0,False
+tables/alt_consistency_check.csv,identical,0.0,False
+tables/alt_frozen_vs_retuned.csv,identical,0.0,False
+tables/alt_importance_rank_agreement.csv,identical,0.0,False
+tables/alt_importance_top10.csv,identical,0.0,False
+tables/alt_metric_shift.csv,identical,0.0,False
+tables/alt_metrics_by_scheme.csv,identical,0.0,False
+tables/alt_rank_correlations.csv,identical,0.0,False
+tables/alt_rankings.csv,identical,0.0,False
+tables/alt_selected_hyperparameters.csv,identical,0.0,False
+tables/alt_selected_model.csv,identical,0.0,False
+tables/alt_shift_decomposition.csv,identical,0.0,False
+tables/alt_split_crosstab.csv,identical,0.0,False
+tables/alt_split_description.csv,identical,0.0,False
+tables/alt_temporal/q2_classwise_errors.csv,identical,0.0,False
+tables/alt_temporal/q2_confusion_matrices.csv,identical,0.0,False
+tables/alt_temporal/q2_cv_metrics.csv,identical,0.0,False
+tables/alt_temporal/q2_error_numeric_profile.csv,identical,0.0,False
+tables/alt_temporal/q2_error_overlap.csv,identical,0.0,False
+tables/alt_temporal/q2_error_patterns.csv,identical,0.0,False
+tables/alt_temporal/q2_error_patterns_all_models.csv,identical,0.0,False
+tables/alt_temporal/q2_final_configs.json,identical,0.0,False
+tables/alt_temporal/q2_imbalance_interventions.csv,identical,0.0,False
+tables/alt_temporal/q2_metric_context.csv,identical,0.0,False
+tables/alt_temporal/q2_metric_rankings.csv,identical,0.0,False
+tables/alt_temporal/q2_misclassified_examples.csv,identical,0.0,False
+tables/alt_temporal/q2_nb_vs_lr_same_representation.csv,identical,0.0,False
+tables/alt_temporal/q2_per_class_metrics.csv,identical,0.0,False
+tables/alt_temporal/q2_reliability.csv,identical,0.0,False
+tables/alt_temporal/q2_representations.csv,identical,0.0,False
+tables/alt_temporal/q2_scaling_ablation.csv,identical,0.0,False
+tables/alt_temporal/q2_search_knn.csv,identical,0.0,False
+tables/alt_temporal/q2_search_logreg.csv,identical,0.0,False
+tables/alt_temporal/q2_search_nb.csv,identical,0.0,False
+tables/alt_temporal/q2_search_space.csv,identical,0.0,False
+tables/alt_temporal/q2_selected_configs.csv,identical,0.0,False
+tables/alt_temporal/q2_threshold_curves.csv,identical,0.0,False
+tables/alt_temporal/q2_threshold_ties.csv,identical,0.0,False
+tables/alt_temporal/q2_twin_counts.csv,identical,0.0,False
+tables/alt_temporal/q2_validation_metrics.csv,identical,0.0,False
+tables/alt_temporal/q4_adaboost_search_results.csv,identical,0.0,False
+tables/alt_temporal/q4_boosting_cv_grid.csv,identical,0.0,False
+tables/alt_temporal/q4_boosting_staged_curves.csv,identical,0.0,False
+tables/alt_temporal/q4_confusion_matrices.csv,identical,0.0,False
+tables/alt_temporal/q4_cv_consistency_check.csv,identical,0.0,False
+tables/alt_temporal/q4_ensemble_staged_curves.csv,identical,0.0,False
+tables/alt_temporal/q4_feature_importance.csv,identical,0.0,False
+tables/alt_temporal/q4_final_configs.json,identical,0.0,False
+tables/alt_temporal/q4_gb_search_results.csv,identical,0.0,False
+tables/alt_temporal/q4_gini_vs_entropy.csv,text differs,0.0,False
+tables/alt_temporal/q4_grid_positions.csv,identical,0.0,False
+tables/alt_temporal/q4_importance_duplicate_feature.csv,identical,0.0,False
+tables/alt_temporal/q4_importance_noise_features.csv,identical,0.0,False
+tables/alt_temporal/q4_importance_rank_agreement.csv,identical,0.0,False
+tables/alt_temporal/q4_model_comparison.csv,identical,0.0,False
+tables/alt_temporal/q4_n_estimators_gain.csv,identical,0.0,False
+tables/alt_temporal/q4_per_class_metrics.csv,identical,0.0,False
+tables/alt_temporal/q4_rf_max_depth_study.csv,identical,0.0,False
+tables/alt_temporal/q4_rf_max_features_study.csv,identical,0.0,False
+tables/alt_temporal/q4_rf_n_estimators_curve.csv,identical,0.0,False
+tables/alt_temporal/q4_rf_search_results.csv,identical,0.0,False
+tables/alt_temporal/q4_search_spaces.csv,identical,0.0,False
+tables/alt_temporal/q4_selected_hyperparameters.csv,identical,0.0,False
+tables/alt_temporal/q4_small_tree_vs_selected.csv,identical,0.0,False
+tables/alt_temporal/q4_staged_peak.csv,identical,0.0,False
+tables/alt_temporal/q4_summary.csv,numeric difference,152.7868873508484,False
+tables/alt_temporal/q4_timing.csv,text differs,152.7868873508484,True
+tables/alt_temporal/q4_tree_decision_paths.csv,identical,0.0,False
+tables/alt_temporal/q4_tree_depth_curve.csv,identical,0.0,False
+tables/alt_temporal/q4_tree_search_results.csv,identical,0.0,False
+tables/alt_threshold_analysis.csv,identical,0.0,False
+tables/environment.json,content differs,,False
+tables/q1_anomaly_checks.csv,identical,0.0,False
+tables/q1_audit_table.csv,identical,0.0,False
+tables/q1_category_handling.csv,identical,0.0,False
+tables/q1_cautioned_ablation.csv,numeric difference,2.882144061855385e-06,False
+tables/q1_cleaning_log.csv,identical,0.0,False
+tables/q1_dataset_summary.csv,identical,0.0,False
+tables/q1_duplicate_check.csv,identical,0.0,False
+tables/q1_leakage_demo.csv,identical,0.0,False
+tables/q1_problematic_predictors.csv,identical,0.0,False
+tables/q1_split_comparison.csv,identical,0.0,False
+tables/q1_split_deviation.csv,identical,0.0,False
+tables/q1_temporal_check.csv,identical,0.0,False
+tables/q1_train_only_statistics.csv,identical,0.0,False
+tables/q2_classwise_errors.csv,identical,0.0,False
+tables/q2_confusion_matrices.csv,identical,0.0,False
+tables/q2_cv_metrics.csv,identical,0.0,False
+tables/q2_error_numeric_profile.csv,identical,0.0,False
+tables/q2_error_overlap.csv,identical,0.0,False
+tables/q2_error_patterns.csv,identical,0.0,False
+tables/q2_error_patterns_all_models.csv,identical,0.0,False
+tables/q2_final_configs.json,identical,0.0,False
+tables/q2_imbalance_interventions.csv,identical,0.0,False
+tables/q2_metric_context.csv,identical,0.0,False
+tables/q2_metric_rankings.csv,identical,0.0,False
+tables/q2_misclassified_examples.csv,identical,0.0,False
+tables/q2_nb_vs_lr_same_representation.csv,identical,0.0,False
+tables/q2_per_class_metrics.csv,identical,0.0,False
+tables/q2_reliability.csv,identical,0.0,False
+tables/q2_representations.csv,identical,0.0,False
+tables/q2_scaling_ablation.csv,identical,0.0,False
+tables/q2_search_knn.csv,identical,0.0,False
+tables/q2_search_logreg.csv,identical,0.0,False
+tables/q2_search_nb.csv,identical,0.0,False
+tables/q2_search_space.csv,identical,0.0,False
+tables/q2_selected_configs.csv,identical,0.0,False
+tables/q2_threshold_curves.csv,identical,0.0,False
+tables/q2_threshold_ties.csv,identical,0.0,False
+tables/q2_twin_counts.csv,identical,0.0,False
+tables/q2_validation_metrics.csv,identical,0.0,False
+tables/q3_alpha_curves.csv,identical,0.0,False
+tables/q3_alpha_selection.csv,identical,0.0,False
+tables/q3_audit_table.csv,identical,0.0,False
+tables/q3_coefficient_stability.csv,identical,0.0,False
+tables/q3_coefficient_stability_by_feature.csv,identical,0.0,False
+tables/q3_coefficient_summary.csv,identical,0.0,False
+tables/q3_coefficients.csv,identical,0.0,False
+tables/q3_complexity_ols_n_features.csv,identical,0.0,False
+tables/q3_complexity_poly_degree.csv,identical,0.0,False
+tables/q3_complexity_tree_depth.csv,identical,0.0,False
+tables/q3_correlated_pair_coefficients.csv,identical,0.0,False
+tables/q3_correlation_summary.csv,identical,0.0,False
+tables/q3_cv_paired_differences.csv,numeric difference,1.0061396160665481e-16,False
+tables/q3_dataset_summary.csv,identical,0.0,False
+tables/q3_final_configs.json,content differs,,False
+tables/q3_grid_rf.csv,identical,0.0,False
+tables/q3_grid_tree.csv,identical,0.0,False
+tables/q3_group_cv_check.csv,identical,0.0,False
+tables/q3_high_correlation_pairs.csv,identical,0.0,False
+tables/q3_largest_residuals.csv,numeric difference,2.7755575615628914e-16,False
+tables/q3_lasso_selected_features.csv,identical,0.0,False
+tables/q3_learning_curves.csv,numeric difference,9.8879238130678e-17,False
+tables/q3_metrics.csv,identical,0.0,False
+tables/q3_missing_mechanism.csv,identical,0.0,False
+tables/q3_missing_strategy.csv,numeric difference,1.1102230246251565e-16,False
+tables/q3_missing_summary.csv,identical,0.0,False
+tables/q3_outlier_audit.csv,identical,0.0,False
+tables/q3_outlier_summary.csv,identical,0.0,False
+tables/q3_residual_diagnostics.csv,identical,0.0,False
+tables/q3_residuals_by_population_bin.csv,identical,0.0,False
+tables/q3_residuals_by_prediction_bin.csv,numeric difference,1.1102230246251565e-16,False
+tables/q3_residuals_by_state.csv,numeric difference,1.1102230246251565e-16,False
+tables/q3_search_spaces.csv,identical,0.0,False
+tables/q3_selected_configs.csv,identical,0.0,False
+tables/q3_split_summary.csv,identical,0.0,False
+tables/q3_state_overlap.csv,identical,0.0,False
+tables/q3_target_summary.csv,identical,0.0,False
+tables/q3_test_check.csv,identical,0.0,False
+tables/q3_test_check_run.json,identical,0.0,False
+tables/q3_validation_predictions.csv,new (no previous file),,False
+tables/q3_vif.csv,identical,0.0,False
+tables/q4_adaboost_search_results.csv,identical,0.0,False
+tables/q4_boosting_cv_grid.csv,identical,0.0,False
+tables/q4_boosting_staged_curves.csv,identical,0.0,False
+tables/q4_confusion_matrices.csv,identical,0.0,False
+tables/q4_cv_consistency_check.csv,identical,0.0,False
+tables/q4_ensemble_staged_curves.csv,identical,0.0,False
+tables/q4_feature_importance.csv,identical,0.0,False
+tables/q4_final_configs.json,identical,0.0,False
+tables/q4_gb_search_results.csv,identical,0.0,False
+tables/q4_gini_vs_entropy.csv,text differs,0.0,False
+tables/q4_grid_positions.csv,identical,0.0,False
+tables/q4_importance_duplicate_feature.csv,identical,0.0,False
+tables/q4_importance_noise_features.csv,identical,0.0,False
+tables/q4_importance_rank_agreement.csv,identical,0.0,False
+tables/q4_model_comparison.csv,identical,0.0,False
+tables/q4_n_estimators_gain.csv,identical,0.0,False
+tables/q4_per_class_metrics.csv,identical,0.0,False
+tables/q4_rf_max_depth_study.csv,identical,0.0,False
+tables/q4_rf_max_features_study.csv,identical,0.0,False
+tables/q4_rf_n_estimators_curve.csv,identical,0.0,False
+tables/q4_rf_search_results.csv,identical,0.0,False
+tables/q4_search_spaces.csv,identical,0.0,False
+tables/q4_selected_hyperparameters.csv,identical,0.0,False
+tables/q4_small_tree_vs_selected.csv,identical,0.0,False
+tables/q4_staged_peak.csv,identical,0.0,False
+tables/q4_summary.csv,numeric difference,19.378462671206336,False
+tables/q4_timing.csv,numeric difference,19.378462671206336,True
+tables/q4_tree_decision_paths.csv,identical,0.0,False
+tables/q4_tree_depth_curve.csv,identical,0.0,False
+tables/q4_tree_search_results.csv,identical,0.0,False
+tables/q5_bootstrap_main_pair.csv,identical,0.0,False
+tables/q5_bootstrap_model_intervals.csv,identical,0.0,False
+tables/q5_bootstrap_pairwise.csv,identical,0.0,False
+tables/q5_bootstrap_pairwise_macro_f1.csv,identical,0.0,False
+tables/q5_candidates.csv,identical,0.0,False
+tables/q5_cv_consistency.csv,identical,0.0,False
+tables/q5_cv_folds.csv,identical,0.0,False
+tables/q5_cv_paired_differences.csv,identical,0.0,False
+tables/q5_cv_summary.csv,identical,0.0,False
+tables/q5_frozen_candidates.json,content differs,,False
+tables/q5_logreg_calendar_coefficients.csv,identical,0.0,False
+tables/q5_mcda_candidate_sets.csv,identical,0.0,False
+tables/q5_mcda_candidate_sets_detail.csv,numeric difference,0.004727631533909593,False
+tables/q5_mcda_criteria.csv,identical,0.0,False
+tables/q5_mcda_definition_sensitivity.csv,numeric difference,0.016666666666666607,False
+tables/q5_mcda_normalised.csv,numeric difference,0.02574423700327,False
+tables/q5_mcda_one_at_a_time.csv,text differs,0.0301151723478212,True
+tables/q5_mcda_one_at_a_time_summary.csv,text differs,1.0,True
+tables/q5_mcda_profiles.csv,numeric difference,0.008911758766186106,False
+tables/q5_mcda_random_weights.csv,numeric difference,0.05069999999999997,False
+tables/q5_mcda_raw.csv,numeric difference,9.450973052565587,False
+tables/q5_mcda_rubric.csv,identical,0.0,False
+tables/q5_mcda_rubric_sensitivity.csv,numeric difference,0.002108578792124907,False
+tables/q5_mcda_scores.csv,numeric difference,0.0015843337664649404,False
+tables/q5_mcda_weights.csv,identical,0.0,False
+tables/q5_model_descriptors.csv,identical,0.0,False
+tables/q5_robustness_design.csv,identical,0.0,False
+tables/q5_robustness_feature_knockout.csv,identical,0.0,False
+tables/q5_robustness_missing.csv,identical,0.0,False
+tables/q5_robustness_missing_macro_f1.csv,identical,0.0,False
+tables/q5_robustness_noise.csv,identical,0.0,False
+tables/q5_robustness_noise_macro_f1.csv,identical,0.0,False
+tables/q5_robustness_runs.csv,identical,0.0,False
+tables/q5_robustness_scores.csv,identical,0.0,False
+tables/q5_stability_bootstrap.csv,identical,0.0,False
+tables/q5_stability_over_time.csv,identical,0.0,True
+tables/q5_threshold_check.csv,identical,0.0,False
+tables/q5_timing.csv,numeric difference,9.450973052565587,True
+tables/q5_tree_rules.csv,identical,0.0,False
+tables/q5_twin_free_validation.csv,identical,0.0,False
+tables/q5_validation_metrics.csv,identical,0.0,False
+data/processed/crime_split.csv,identical,0.0,False
+data/processed/hotel_split.csv,identical,0.0,False
+data/processed/hotel_split_temporal.csv,identical,0.0,False
+q3_final_configs.json sha256 vs the Q3b record,differs,,False

@@ -1,0 +1,11 @@
+,stratified,temporal
+selected_by_cv,Random Forest,Random Forest
+cv_f1_macro,0.7274016470973019,0.7145034346319796
+cv_f1_macro_std,0.006458150512174758,0.005644033366500531
+val_f1_macro_of_selected,0.7186009121906878,0.6414506920361365
+runner_up_by_cv,Gradient Boosting,Gradient Boosting
+cv_margin_over_runner_up,0.0018884900701190421,0.003118227157956177
+best_on_validation,Random Forest,Naive Bayes
+val_f1_macro_of_best,0.7186009121906878,0.6664125687278939
+cv_choice_is_best_on_validation,True,False
+best_non_tree_by_cv,Logistic Regression,k-NN

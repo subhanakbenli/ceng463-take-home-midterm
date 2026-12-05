@@ -1,0 +1,9 @@
+model,subsets_containing_model,wins,share_of_containing_subsets_won,size4_subsets_containing_model,size4_wins
+logreg,41.0,1.0,0.024390243902439025,19.0,1.0
+nb,41.0,0.0,0.0,19.0,0.0
+knn,36.0,0.0,0.0,15.0,0.0
+tree,36.0,30.0,0.8333333333333334,15.0,13.0
+rf,37.0,21.0,0.5675675675675675,16.0,11.0
+adaboost,37.0,0.0,0.0,16.0,0.0
+gb,37.0,5.0,0.13513513513513514,16.0,4.0
+(all admissible subsets),57.0,57.0,,29.0,29.0

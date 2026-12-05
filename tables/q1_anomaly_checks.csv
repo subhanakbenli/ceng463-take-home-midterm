@@ -1,0 +1,11 @@
+check,rows,share_pct,handling
+Exact duplicate rows (all columns equal),6092,15.207189216175736,removed (first copy kept)
+Zero guests (adults + children + babies = 0),13,0.03245132301547679,removed
+Negative average daily rate (adr < 0),1,0.002496255616575137,removed
+Average daily rate of exactly 0,751,1.8746879680479283,kept
+Zero nights booked,384,0.9585621567648528,kept
+More than 28 nights booked,25,0.06240639041437844,kept
+Five or more adults in one booking,16,0.03994008986520219,kept
+Lead time longer than one year,444,1.108337493759361,kept
+meal = 'Undefined',1169,2.9181228157763353,kept as its own category
+distribution_channel = 'Undefined',1,0.002496255616575137,kept (merged as infrequent)

@@ -1,0 +1,13 @@
+\begin{tabular}{llrrrrrrrrrr}
+\toprule
+ &  & cv\_accuracy\_mean & cv\_accuracy\_std & cv\_f1\_macro\_mean & cv\_f1\_macro\_std & cv\_roc\_auc\_mean & cv\_roc\_auc\_std & cv\_pr\_auc\_mean & cv\_pr\_auc\_std & lbfgs\_iterations\_full\_fit & lbfgs\_max\_iter \\
+model & numeric columns standardised &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{2}{*}{Logistic Regression} & True & 0.8169 & 0.0047 & 0.6909 & 0.0084 & 0.8015 & 0.0064 & 0.6152 & 0.0078 & 268.0000 & 5000.0000 \\
+ & False & 0.8165 & 0.0054 & 0.6914 & 0.0095 & 0.8007 & 0.0058 & 0.6137 & 0.0070 & 5000.0000 & 5000.0000 \\
+\cline{1-12}
+\multirow[t]{2}{*}{k-NN} & True & 0.8056 & 0.0038 & 0.6881 & 0.0062 & 0.7845 & 0.0045 & 0.5604 & 0.0106 & NaN & NaN \\
+ & False & 0.7624 & 0.0031 & 0.5649 & 0.0069 & 0.7076 & 0.0059 & 0.4087 & 0.0059 & NaN & NaN \\
+\cline{1-12}
+\bottomrule
+\end{tabular}

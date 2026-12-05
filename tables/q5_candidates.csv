@@ -1,0 +1,9 @@
+name,model,role,family,tuned_in,hyperparameters
+dummy,Majority dummy,reference,baseline (majority class),q2_final_configs,none
+logreg,Logistic Regression,candidate,"linear, probabilistic",q2_final_configs,"C=100.0, class_weight=None"
+nb,Naive Bayes,candidate,probabilistic (generative),q2_final_configs,"representation=bernoulli, n_bins=3, alpha=50.0"
+knn,k-NN,candidate,instance-based,q2_final_configs,"n_neighbors=15, weights=distance"
+tree,Decision Tree,candidate,single tree,q4_final_configs,"criterion=gini, max_depth=20, min_samples_leaf=1, ccp_alpha=0.0005"
+rf,Random Forest,candidate,ensemble (bagging),q4_final_configs,"max_depth=None, max_features=0.3, n_estimators=300"
+adaboost,AdaBoost,candidate,ensemble (boosting),q4_final_configs,"learning_rate=1.5, n_estimators=1500"
+gb,Gradient Boosting,candidate,ensemble (boosting),q4_final_configs,"learning_rate=0.3, n_estimators=600"

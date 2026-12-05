@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrrrrrrrrrr}
+\toprule
+ & all rows: n\_rows & all rows: cancel\_rate & all rows: macro\_f1 & all rows: accuracy & rows with a training twin: n\_rows & rows with a training twin: cancel\_rate & rows with a training twin: macro\_f1 & rows with a training twin: accuracy & twin-free rows: n\_rows & twin-free rows: cancel\_rate & twin-free rows: macro\_f1 & twin-free rows: accuracy & macro\_f1\_twin\_free\_minus\_all \\
+model &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+dummy & 6791 & 0.2349 & 0.4335 & 0.7651 & 370 & 0.1811 & 0.4502 & 0.8189 & 6421 & 0.2380 & 0.4325 & 0.7620 & -0.0010 \\
+logreg & 6791 & 0.2349 & 0.6835 & 0.8137 & 370 & 0.1811 & 0.5767 & 0.8243 & 6421 & 0.2380 & 0.6873 & 0.8131 & 0.0038 \\
+nb & 6791 & 0.2349 & 0.6611 & 0.7313 & 370 & 0.1811 & 0.5861 & 0.8000 & 6421 & 0.2380 & 0.6619 & 0.7273 & 0.0008 \\
+knn & 6791 & 0.2349 & 0.6838 & 0.8028 & 370 & 0.1811 & 0.7066 & 0.8459 & 6421 & 0.2380 & 0.6826 & 0.8003 & -0.0013 \\
+tree & 6791 & 0.2349 & 0.6860 & 0.8086 & 370 & 0.1811 & 0.5952 & 0.8270 & 6421 & 0.2380 & 0.6891 & 0.8075 & 0.0031 \\
+rf & 6791 & 0.2349 & 0.7186 & 0.8218 & 370 & 0.1811 & 0.7035 & 0.8432 & 6421 & 0.2380 & 0.7191 & 0.8206 & 0.0005 \\
+adaboost & 6791 & 0.2349 & 0.6842 & 0.8118 & 370 & 0.1811 & 0.5680 & 0.8243 & 6421 & 0.2380 & 0.6881 & 0.8111 & 0.0039 \\
+gb & 6791 & 0.2349 & 0.7082 & 0.8133 & 370 & 0.1811 & 0.6389 & 0.8486 & 6421 & 0.2380 & 0.7101 & 0.8112 & 0.0019 \\
+\bottomrule
+\end{tabular}

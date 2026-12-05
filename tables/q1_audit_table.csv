@@ -1,0 +1,32 @@
+column,role,dtype,missing,missing_pct,unique,values
+is_canceled,target,int64,0,0.0,2,min 0 / median 0 / max 1
+lead_time,numeric feature,int64,0,0.0,412,min 0 / median 57 / max 737
+arrival_date_year,metadata (not a feature),int64,0,0.0,3,min 2015 / median 2016 / max 2017
+arrival_date_month,categorical feature,object,0,0.0,12,most frequent: August (12.2%)
+arrival_date_week_number,numeric feature,int64,0,0.0,53,min 1 / median 28 / max 53
+arrival_date_day_of_month,numeric feature,int64,0,0.0,31,min 1 / median 16 / max 31
+stays_in_weekend_nights,numeric feature (cautioned),int64,0,0.0,16,min 0 / median 1 / max 19
+stays_in_week_nights,numeric feature (cautioned),int64,0,0.0,31,min 0 / median 3 / max 50
+adults,numeric feature (cautioned),int64,0,0.0,14,min 0 / median 2 / max 55
+children,numeric feature (cautioned),float64,0,0.0,5,min 0 / median 0 / max 10
+babies,numeric feature,int64,0,0.0,3,min 0 / median 0 / max 2
+meal,categorical feature (cautioned),object,0,0.0,5,most frequent: BB (74.9%)
+country,excluded: updated at check-in,object,464,1.1582626060908638,125,most frequent: PRT (44.5%)
+market_segment,categorical feature,object,0,0.0,6,most frequent: Online TA (44.3%)
+distribution_channel,categorical feature,object,0,0.0,4,most frequent: TA/TO (72.2%)
+is_repeated_guest,numeric feature,int64,0,0.0,2,min 0 / median 0 / max 1
+previous_cancellations,numeric feature,int64,0,0.0,11,min 0 / median 0 / max 26
+previous_bookings_not_canceled,numeric feature,int64,0,0.0,31,min 0 / median 0 / max 30
+reserved_room_type,categorical feature,object,0,0.0,10,most frequent: A (58.4%)
+assigned_room_type,excluded: post-booking,object,0,0.0,11,most frequent: A (42.6%)
+booking_changes,excluded: post-booking,int64,0,0.0,15,min 0 / median 0 / max 17
+deposit_type,categorical feature,object,0,0.0,3,most frequent: No Deposit (95.4%)
+agent,categorical feature,float64,8209,20.4917623564653,185,most frequent: 240 (43.7%)
+company,categorical feature,float64,36952,92.24163754368448,235,most frequent: 223 (25.2%)
+days_in_waiting_list,numeric feature,int64,0,0.0,44,min 0 / median 0 / max 185
+customer_type,categorical feature,object,0,0.0,4,most frequent: Transient (75.4%)
+adr,numeric feature,float64,0,0.0,5880,min -6.38 / median 75 / max 508
+required_car_parking_spaces,excluded: post-booking,int64,0,0.0,5,min 0 / median 0 / max 8
+total_of_special_requests,numeric feature,int64,0,0.0,6,min 0 / median 0 / max 5
+reservation_status,excluded: target-derived,object,0,0.0,3,most frequent: Check-Out (72.2%)
+reservation_status_date,excluded: target-derived,object,0,0.0,913,most frequent: 2017-01-19 (0.4%)

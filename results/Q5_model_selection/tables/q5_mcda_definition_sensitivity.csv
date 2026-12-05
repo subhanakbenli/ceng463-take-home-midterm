@@ -1,0 +1,33 @@
+criterion,definition,normalisation,is_baseline,winner,runner_up,margin,winner_changed
+(baseline),baseline definitions of all criteria,"measured min-max, rubric fixed 1-5",True,tree,rf,0.059489979899499335,False
+(baseline),baseline definitions of all criteria,min-max for every criterion,False,tree,logreg,0.1500239903245849,False
+(baseline),baseline definitions of all criteria,rank,False,tree,rf,0.033333333333333104,False
+(baseline),baseline definitions of all criteria,ratio to best,False,tree,logreg,0.019839368560496506,False
+robustness_missing,"retained skill, missing values","measured min-max, rubric fixed 1-5",False,tree,rf,0.1070296211645888,False
+robustness_missing,"retained skill, missing values",min-max for every criterion,False,tree,logreg,0.13412498916109727,False
+robustness_missing,"retained skill, missing values",rank,False,tree,rf,0.1333333333333332,False
+robustness_missing,"retained skill, missing values",ratio to best,False,tree,logreg,0.028991178784311344,False
+robustness_missing,"retained ratio, missing values","measured min-max, rubric fixed 1-5",False,tree,rf,0.1145617003641064,False
+robustness_missing,"retained ratio, missing values",min-max for every criterion,False,tree,logreg,0.13239020704840299,False
+robustness_missing,"retained ratio, missing values",rank,False,tree,rf,0.1333333333333332,False
+robustness_missing,"retained ratio, missing values",ratio to best,False,tree,logreg,0.01940321973350856,False
+robustness_missing,Macro-F1 at the highest missing rate,"measured min-max, rubric fixed 1-5",False,tree,rf,0.08409991121069182,False
+robustness_missing,Macro-F1 at the highest missing rate,min-max for every criterion,False,tree,logreg,0.13863348324867586,False
+robustness_missing,Macro-F1 at the highest missing rate,rank,False,tree,rf,0.11666666666666659,False
+robustness_missing,Macro-F1 at the highest missing rate,ratio to best,False,tree,logreg,0.022407256150441368,False
+robustness_missing,mean Macro-F1 under numeric noise,"measured min-max, rubric fixed 1-5",False,tree,rf,0.06951978745650544,False
+robustness_missing,mean Macro-F1 under numeric noise,min-max for every criterion,False,tree,logreg,0.14359673769488013,False
+robustness_missing,mean Macro-F1 under numeric noise,rank,False,tree,rf,0.08333333333333315,False
+robustness_missing,mean Macro-F1 under numeric noise,ratio to best,False,tree,logreg,0.021472516259884,False
+robustness_missing,"retained skill, numeric noise","measured min-max, rubric fixed 1-5",False,tree,rf,0.12289241665149087,False
+robustness_missing,"retained skill, numeric noise",min-max for every criterion,False,tree,logreg,0.1752482395338173,False
+robustness_missing,"retained skill, numeric noise",rank,False,tree,rf,0.1333333333333333,False
+robustness_missing,"retained skill, numeric noise",ratio to best,False,tree,logreg,0.03422360690397186,False
+stability_over_time,later-period ROC-AUC,"measured min-max, rubric fixed 1-5",False,tree,rf,0.018435621314570105,False
+stability_over_time,later-period ROC-AUC,min-max for every criterion,False,tree,rf,0.11843562131457008,False
+stability_over_time,later-period ROC-AUC,rank,False,tree,rf,0.033333333333333104,False
+stability_over_time,later-period ROC-AUC,ratio to best,False,tree,logreg,0.019249667525930603,False
+stability_over_time,later-period Macro-F1 / stratified validation Macro-F1,"measured min-max, rubric fixed 1-5",False,tree,rf,0.10472300472048945,False
+stability_over_time,later-period Macro-F1 / stratified validation Macro-F1,min-max for every criterion,False,tree,logreg,0.14619594149202297,False
+stability_over_time,later-period Macro-F1 / stratified validation Macro-F1,rank,False,tree,logreg,0.09999999999999987,False
+stability_over_time,later-period Macro-F1 / stratified validation Macro-F1,ratio to best,False,tree,logreg,0.019169860169185204,False

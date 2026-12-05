@@ -1,0 +1,17 @@
+model,true,predicted,count,share_of_true_class
+Majority dummy,not canceled,not canceled,4639,1.0
+Majority dummy,not canceled,canceled,0,0.0
+Majority dummy,canceled,not canceled,2152,1.0
+Majority dummy,canceled,canceled,0,0.0
+Logistic Regression,not canceled,not canceled,4417,0.9521448588057772
+Logistic Regression,not canceled,canceled,222,0.04785514119422289
+Logistic Regression,canceled,not canceled,1397,0.6491635687732342
+Logistic Regression,canceled,canceled,755,0.3508364312267658
+Naive Bayes,not canceled,not canceled,2982,0.6428109506359129
+Naive Bayes,not canceled,canceled,1657,0.3571890493640871
+Naive Bayes,canceled,not canceled,519,0.24117100371747213
+Naive Bayes,canceled,canceled,1633,0.7588289962825279
+k-NN,not canceled,not canceled,4240,0.9139900840698426
+k-NN,not canceled,canceled,399,0.08600991593015736
+k-NN,canceled,not canceled,1439,0.6686802973977695
+k-NN,canceled,canceled,713,0.3313197026022305

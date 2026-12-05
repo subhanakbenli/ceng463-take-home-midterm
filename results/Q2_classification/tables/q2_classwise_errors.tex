@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & canceled bookings missed (FN) & miss rate among canceled & kept bookings flagged (FP) & false-alarm rate among not canceled & all errors & share of errors that are FN & accuracy & f1\_macro \\
+model &  &  &  &  &  &  &  &  \\
+\midrule
+Majority dummy & 1595.0000 & 1.0000 & 0.0000 & 0.0000 & 1595.0000 & 1.0000 & 0.7651 & 0.4335 \\
+Logistic Regression & 1009.0000 & 0.6326 & 254.0000 & 0.0489 & 1263.0000 & 0.7989 & 0.8140 & 0.6840 \\
+Naive Bayes & 657.0000 & 0.4119 & 1168.0000 & 0.2248 & 1825.0000 & 0.3600 & 0.7313 & 0.6611 \\
+k-NN & 952.0000 & 0.5969 & 387.0000 & 0.0745 & 1339.0000 & 0.7110 & 0.8028 & 0.6838 \\
+\bottomrule
+\end{tabular}

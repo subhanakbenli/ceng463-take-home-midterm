@@ -1,0 +1,14 @@
+\begin{tabular}{llrrrrlrrlrrl}
+\toprule
+ & best\_model & later\_period\_f1\_macro & difference\_from\_best & ci\_low & ci\_high & ci\_excludes\_zero & share\_model\_ahead & share\_best\_ahead & sampling\_unit & n\_resamples & n\_units & interval \\
+model &  &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+nb & nb & 0.6777 & 0.0000 & NaN & NaN & NaN & NaN & NaN & one later-period booking, resampled with replacement & 5000 & 6791 & 95\% percentile \\
+logreg & nb & 0.6643 & -0.0134 & -0.0287 & 0.0008 & False & 0.0342 & 0.9658 & one later-period booking, resampled with replacement & 5000 & 6791 & 95\% percentile \\
+tree & nb & 0.6627 & -0.0150 & -0.0296 & -0.0004 & True & 0.0226 & 0.9774 & one later-period booking, resampled with replacement & 5000 & 6791 & 95\% percentile \\
+rf & nb & 0.6423 & -0.0355 & -0.0509 & -0.0201 & True & 0.0000 & 1.0000 & one later-period booking, resampled with replacement & 5000 & 6791 & 95\% percentile \\
+gb & nb & 0.6393 & -0.0384 & -0.0541 & -0.0234 & True & 0.0000 & 1.0000 & one later-period booking, resampled with replacement & 5000 & 6791 & 95\% percentile \\
+knn & nb & 0.6334 & -0.0444 & -0.0590 & -0.0297 & True & 0.0000 & 1.0000 & one later-period booking, resampled with replacement & 5000 & 6791 & 95\% percentile \\
+adaboost & nb & 0.6147 & -0.0630 & -0.0795 & -0.0472 & True & 0.0000 & 1.0000 & one later-period booking, resampled with replacement & 5000 & 6791 & 95\% percentile \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,13 @@
+\begin{tabular}{llllrrrrrrrr}
+\toprule
+ &  &  & hyperparameters & cv\_accuracy\_mean & cv\_accuracy\_std & cv\_f1\_macro\_mean & cv\_f1\_macro\_std & cv\_roc\_auc\_mean & cv\_roc\_auc\_std & cv\_pr\_auc\_mean & cv\_pr\_auc\_std \\
+model & representation & class_weight &  &  &  &  &  &  &  &  &  \\
+\midrule
+Naive Bayes (Bernoulli) & all-binary & none & n\_bins=3, alpha=1 & 0.7378 & 0.0115 & 0.6636 & 0.0124 & 0.7535 & 0.0102 & 0.4737 & 0.0143 \\
+\cline{1-12} \cline{2-12}
+\multirow[t]{2}{*}{Logistic Regression} & all-binary & none & C=10, n\_bins=3 & 0.8336 & 0.0030 & 0.6833 & 0.0059 & 0.8070 & 0.0038 & 0.5846 & 0.0078 \\
+\cline{2-12}
+ & dense (own) & none & C=10 & 0.8257 & 0.0043 & 0.6468 & 0.0100 & 0.7824 & 0.0048 & 0.5547 & 0.0168 \\
+\cline{1-12} \cline{2-12}
+\bottomrule
+\end{tabular}

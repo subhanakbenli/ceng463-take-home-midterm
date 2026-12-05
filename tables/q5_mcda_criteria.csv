@@ -1,0 +1,8 @@
+criterion,unit,higher_is_better,log,kind,baseline_weight,normalisation
+performance,mean CV Macro-F1,True,False,measured,0.35,"min-max across candidates, 1 = best"
+stability_over_time,Macro-F1 on the later period (fitted on the earlier period),True,False,measured,0.2,"min-max across candidates, 1 = best"
+robustness_missing,"mean validation Macro-F1 under missing values (5%-40% of cells, 10 seeds)",True,False,measured,0.1,"min-max across candidates, 1 = best"
+interpretability,rubric score 1-5,True,False,judged,0.15,"fixed scale, (score - 1) / 4"
+implementation_simplicity,rubric score 1-5,True,False,judged,0.1,"fixed scale, (score - 1) / 4"
+inference_cost,"ms per 1,000 bookings, one core",False,True,measured,0.05,"min-max of log10 across candidates, 1 = best"
+training_cost,"seconds, one core",False,True,measured,0.05,"min-max of log10 across candidates, 1 = best"

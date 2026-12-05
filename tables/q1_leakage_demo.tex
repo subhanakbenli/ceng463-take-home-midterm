@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & cv\_macro\_f1 & cv\_macro\_f1\_std & cv\_roc\_auc & cv\_roc\_auc\_std & val\_macro\_f1 & val\_roc\_auc & cv\_minus\_val\_macro\_f1 \\
+procedure &  &  &  &  &  &  &  \\
+\midrule
+VALID & 0.6903 & 0.0090 & 0.8006 & 0.0061 & 0.6806 & 0.7833 & 0.0097 \\
+INVALID-1 target-derived feature & 0.9999 & 0.0002 & 1.0000 & 0.0000 & 1.0000 & 1.0000 & -0.0001 \\
+INVALID-2 post-booking features & 0.7535 & 0.0091 & 0.8690 & 0.0062 & 0.7446 & 0.8542 & 0.0089 \\
+INVALID-3 preprocessing before CV & 0.6905 & 0.0089 & 0.8009 & 0.0059 & 0.6806 & 0.7833 & 0.0099 \\
+VALID-TE target encoding in pipeline & 0.6855 & 0.0077 & 0.8005 & 0.0073 & 0.6792 & 0.7822 & 0.0063 \\
+INVALID-4 target encoding before CV & 0.6897 & 0.0072 & 0.8089 & 0.0064 & 0.6792 & 0.7822 & 0.0105 \\
+INVALID-5 field updated at check-in & 0.7125 & 0.0030 & 0.8541 & 0.0077 & 0.7104 & 0.8423 & 0.0021 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrrlr}
+\toprule
+ & model\_key & train\_time\_s & inference\_time\_s & inference\_ms\_per\_1000\_rows & estimator\_n\_jobs & library\_threads & cpu & repeats \\
+model &  &  &  &  &  &  &  &  \\
+\midrule
+k-NN (Q2 reference) & knn & 0.1683 & 1.2536 & 184.6014 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+Decision Tree & tree & 0.3834 & 0.0209 & 3.0765 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+Random Forest & rf & 21.5762 & 0.3531 & 51.9916 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+AdaBoost & adaboost & 44.5187 & 0.9978 & 146.9370 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+Gradient Boosting & gb & 88.5344 & 0.1178 & 17.3504 & 1 & 1 & AMD EPYC 7B12 & 3 \\
+\bottomrule
+\end{tabular}

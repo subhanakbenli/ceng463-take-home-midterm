@@ -1,0 +1,8 @@
+model,columns_after_preprocessing,project_code_in_model,coefficients,stored_training_rows,n_trees,leaves,depth
+logreg,126,False,126,,,,
+nb,147,True,,,,,
+knn,126,False,,20373,,,
+tree,126,False,,,1,25,12
+rf,126,False,,,300,939390,56
+adaboost,126,False,,,1500,3000,1
+gb,126,False,,,600,4739,3

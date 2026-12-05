@@ -1,0 +1,31 @@
+\begin{tabular}{lllrr}
+\toprule
+ &  &  & count & share\_of\_true\_class \\
+model & true & predicted &  &  \\
+\midrule
+\multirow[t]{4}{*}{Majority dummy} & \multirow[t]{2}{*}{not canceled} & not canceled & 5196 & 1.0000 \\
+ &  & canceled & 0 & 0.0000 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{canceled} & not canceled & 1595 & 1.0000 \\
+ &  & canceled & 0 & 0.0000 \\
+\cline{1-5} \cline{2-5}
+\multirow[t]{4}{*}{Logistic Regression} & \multirow[t]{2}{*}{not canceled} & not canceled & 4942 & 0.9511 \\
+ &  & canceled & 254 & 0.0489 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{canceled} & not canceled & 1009 & 0.6326 \\
+ &  & canceled & 586 & 0.3674 \\
+\cline{1-5} \cline{2-5}
+\multirow[t]{4}{*}{Naive Bayes} & \multirow[t]{2}{*}{not canceled} & not canceled & 4028 & 0.7752 \\
+ &  & canceled & 1168 & 0.2248 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{canceled} & not canceled & 657 & 0.4119 \\
+ &  & canceled & 938 & 0.5881 \\
+\cline{1-5} \cline{2-5}
+\multirow[t]{4}{*}{k-NN} & \multirow[t]{2}{*}{not canceled} & not canceled & 4809 & 0.9255 \\
+ &  & canceled & 387 & 0.0745 \\
+\cline{2-5}
+ & \multirow[t]{2}{*}{canceled} & not canceled & 952 & 0.5969 \\
+ &  & canceled & 643 & 0.4031 \\
+\cline{1-5} \cline{2-5}
+\bottomrule
+\end{tabular}

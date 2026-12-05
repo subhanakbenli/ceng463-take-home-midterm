@@ -1,0 +1,9 @@
+leaf,rule,train_rows,train_share,train_cancel_rate,predicted,val_rows,val_cancel_rate
+4,agent != 240 AND deposit_type != Non Refund AND lead_time > 11.5,8348,0.40975801305649634,0.16890273119310015,not canceled,2842,0.17839549612948627
+3,agent != 240 AND deposit_type != Non Refund AND lead_time <= 11.5,4078,0.2001668875472439,0.06768023540951447,not canceled,1346,0.07057949479940565
+14,agent = 240 AND lead_time > 12.5 AND total_of_special_requests > 0.5,4069,0.19972512639277476,0.3892848365691816,not canceled,1333,0.3668417104276069
+10,agent = 240 AND lead_time <= 12.5 AND previous_cancellations <= 0.5,1905,0.09350611102930349,0.06981627296587926,not canceled,600,0.06833333333333333
+13,agent = 240 AND lead_time > 12.5 AND total_of_special_requests <= 0.5,1867,0.0916408972659893,0.692019282271023,canceled,622,0.6784565916398714
+6,agent != 240 AND deposit_type = Non Refund AND customer_type != Transient-Party,77,0.003779512099347175,1.0,canceled,37,1.0
+7,agent != 240 AND deposit_type = Non Refund AND customer_type = Transient-Party,23,0.001128945172532273,0.30434782608695654,not canceled,9,0.2222222222222222
+11,agent = 240 AND lead_time <= 12.5 AND previous_cancellations > 0.5,6,0.0002945074363127669,0.8333333333333334,canceled,2,1.0

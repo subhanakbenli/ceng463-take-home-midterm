@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrllrr}
+\toprule
+ & train\_time\_s & inference\_time\_s & inference\_ms\_per\_1000\_rows & repeats & timing\_function & cpu & train\_rows & inference\_rows \\
+model &  &  &  &  &  &  &  &  \\
+\midrule
+logreg & 1.7107 & 0.0255 & 3.7535 & 3.0000 & src.evaluation.time\_model (single core) & AMD EPYC 7B12 & 20373 & 6791 \\
+nb & 0.2359 & 0.0389 & 5.7325 & 3.0000 & src.evaluation.time\_model (single core) & AMD EPYC 7B12 & 20373 & 6791 \\
+knn & 0.1805 & 1.3415 & 197.5445 & 3.0000 & src.evaluation.time\_model (single core) & AMD EPYC 7B12 & 20373 & 6791 \\
+tree & 0.4363 & 0.0273 & 4.0190 & 3.0000 & src.evaluation.time\_model (single core) & AMD EPYC 7B12 & 20373 & 6791 \\
+rf & 18.4632 & 0.3344 & 49.2489 & 3.0000 & src.evaluation.time\_model (single core) & AMD EPYC 7B12 & 20373 & 6791 \\
+adaboost & 57.4746 & 1.2315 & 181.3489 & 3.0000 & src.evaluation.time\_model (single core) & AMD EPYC 7B12 & 20373 & 6791 \\
+gb & 45.8419 & 0.0690 & 10.1578 & 3.0000 & src.evaluation.time\_model (single core) & AMD EPYC 7B12 & 20373 & 6791 \\
+\bottomrule
+\end{tabular}

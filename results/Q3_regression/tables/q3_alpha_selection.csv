@@ -1,0 +1,9 @@
+,Ridge,Lasso
+selected alpha (minimum CV RMSE),177.82794100389228,0.001
+CV RMSE at selected alpha,0.14065973231081266,0.14081551284717836
+CV RMSE std at selected alpha,0.008141104985559805,0.009236938691865409
+non-zero coefficients at selected alpha,100.0,57.0
+one-SE-rule alpha,1000.0,0.01467799267622069
+CV RMSE at one-SE-rule alpha,0.14270013738018786,0.14382720030096868
+non-zero coefficients at one-SE-rule alpha,100.0,11.0
+coefficients in the model,100.0,100.0

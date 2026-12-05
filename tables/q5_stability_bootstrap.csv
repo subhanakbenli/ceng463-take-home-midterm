@@ -1,0 +1,8 @@
+model,best_model,later_period_f1_macro,difference_from_best,ci_low,ci_high,ci_excludes_zero,share_model_ahead,share_best_ahead,sampling_unit,n_resamples,n_units,interval
+nb,nb,0.6777344673245096,0.0,,,,,,"one later-period booking, resampled with replacement",5000,6791,95% percentile
+logreg,nb,0.6642999241710531,-0.01343454315345649,-0.02866848272647404,0.0008230052922387809,False,0.0342,0.9658,"one later-period booking, resampled with replacement",5000,6791,95% percentile
+tree,nb,0.662693985570268,-0.015040481754241553,-0.029550385696819104,-0.00036638411568394537,True,0.0226,0.9774,"one later-period booking, resampled with replacement",5000,6791,95% percentile
+rf,nb,0.6422827738457735,-0.03545169347873611,-0.05086898539802971,-0.020086417122675716,True,0.0,1.0,"one later-period booking, resampled with replacement",5000,6791,95% percentile
+gb,nb,0.6393241477149015,-0.03841031960960806,-0.05405863408334368,-0.02341165761774655,True,0.0,1.0,"one later-period booking, resampled with replacement",5000,6791,95% percentile
+knn,nb,0.6333795831348015,-0.04435488418970812,-0.05901267386674562,-0.029720134957930543,True,0.0,1.0,"one later-period booking, resampled with replacement",5000,6791,95% percentile
+adaboost,nb,0.6146912591521094,-0.06304320817240017,-0.07952308822078995,-0.04721946061513319,True,0.0,1.0,"one later-period booking, resampled with replacement",5000,6791,95% percentile

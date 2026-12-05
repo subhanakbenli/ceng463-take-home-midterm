@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrl}
+\toprule
+ & share\_of\_draws\_won & mean\_rank & share\_of\_draws\_in\_top\_2 & baseline\_rank & n\_draws & weight\_distribution \\
+model &  &  &  &  &  &  \\
+\midrule
+tree & 0.8774 & 1.1634 & 0.9611 & 1 & 10000 & Dirichlet(1,...,1) over the 7 criteria \\
+nb & 0.0616 & 3.2619 & 0.3634 & 5 & 10000 & Dirichlet(1,...,1) over the 7 criteria \\
+rf & 0.0328 & 4.0290 & 0.1513 & 2 & 10000 & Dirichlet(1,...,1) over the 7 criteria \\
+gb & 0.0223 & 4.3604 & 0.1107 & 3 & 10000 & Dirichlet(1,...,1) over the 7 criteria \\
+knn & 0.0055 & 4.9350 & 0.0448 & 6 & 10000 & Dirichlet(1,...,1) over the 7 criteria \\
+logreg & 0.0004 & 3.4378 & 0.3687 & 4 & 10000 & Dirichlet(1,...,1) over the 7 criteria \\
+adaboost & 0.0000 & 6.8125 & 0.0000 & 7 & 10000 & Dirichlet(1,...,1) over the 7 criteria \\
+\bottomrule
+\end{tabular}

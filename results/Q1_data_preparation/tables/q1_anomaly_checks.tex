@@ -1,0 +1,17 @@
+\begin{tabular}{lrrl}
+\toprule
+ & rows & share\_pct & handling \\
+check &  &  &  \\
+\midrule
+Exact duplicate rows (all columns equal) & 6092 & 15.21 & removed (first copy kept) \\
+Zero guests (adults + children + babies = 0) & 13 & 0.03 & removed \\
+Negative average daily rate (adr < 0) & 1 & 0.00 & removed \\
+Average daily rate of exactly 0 & 751 & 1.87 & kept \\
+Zero nights booked & 384 & 0.96 & kept \\
+More than 28 nights booked & 25 & 0.06 & kept \\
+Five or more adults in one booking & 16 & 0.04 & kept \\
+Lead time longer than one year & 444 & 1.11 & kept \\
+meal = 'Undefined' & 1169 & 2.92 & kept as its own category \\
+distribution\_channel = 'Undefined' & 1 & 0.00 & kept (merged as infrequent) \\
+\bottomrule
+\end{tabular}

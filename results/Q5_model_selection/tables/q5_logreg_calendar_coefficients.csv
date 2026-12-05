@@ -1,0 +1,16 @@
+input,coefficient
+arrival_date_week_number,-4.030991756792544
+arrival_date_month_April,-3.1231384801078144
+arrival_date_month_August,2.054803496133671
+arrival_date_month_December,6.878845337429985
+arrival_date_month_February,-5.616641751043797
+arrival_date_month_January,-7.246024348839268
+arrival_date_month_July,0.5186033291831025
+arrival_date_month_June,-0.6097956009169339
+arrival_date_month_March,-4.6262321965703475
+arrival_date_month_May,-1.8716853085295324
+arrival_date_month_November,5.550250287320408
+arrival_date_month_October,4.2926395256504355
+arrival_date_month_September,2.9615603138182767
+"(median absolute coefficient, all inputs)",0.585169018761609
+"(correlation of month number and week number, training rows)",0.9951769773384906

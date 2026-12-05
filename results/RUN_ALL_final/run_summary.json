@@ -1,0 +1,74 @@
+{
+  "stamp": "2026-12-03T1730Z",
+  "hardware": {
+    "cpu": "AMD EPYC 7B12",
+    "vcpus": 8,
+    "ram_gb": 51.0,
+    "python": "3.13.18",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scipy": "1.16.3",
+      "scikit-learn": "1.6.1",
+      "matplotlib": "3.10.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.8.0",
+      "nbconvert": "7.17.2"
+    }
+  },
+  "runs": [
+    {
+      "notebook": "Q1_data_preparation",
+      "ok": true,
+      "minutes": 2.9
+    },
+    {
+      "notebook": "Q2_classification",
+      "ok": true,
+      "minutes": 16.4
+    },
+    {
+      "notebook": "Q3_regression",
+      "ok": true,
+      "minutes": 3.8
+    },
+    {
+      "notebook": "Q4_trees_ensembles",
+      "ok": true,
+      "minutes": 39.4
+    },
+    {
+      "notebook": "Q5_model_selection",
+      "ok": true,
+      "minutes": 20.6
+    },
+    {
+      "notebook": "Extra_temporal_Q2",
+      "ok": true,
+      "minutes": 16.3
+    },
+    {
+      "notebook": "Extra_temporal_Q4",
+      "ok": true,
+      "minutes": 41.7
+    },
+    {
+      "notebook": "Extra_temporal_comparison",
+      "ok": true,
+      "minutes": 8.2
+    }
+  ],
+  "archived_previous_outputs": "archive/2026-12-03T1730Z_previous_outputs",
+  "not_run": [
+    "Q3b_regression_test_check (regression test check, run once on 2 Dec)",
+    "Q5e_final_test (final classification test, not yet run)"
+  ],
+  "reproducibility": {
+    "identical": 198,
+    "numeric difference": 19,
+    "text differs": 5,
+    "content differs": 3,
+    "new (no previous file)": 1,
+    "differs": 1
+  }
+}

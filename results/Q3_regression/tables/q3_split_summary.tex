@@ -1,0 +1,15 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+ &  & rows & mean & median & std & share\_above\_0\_5 & mean\_minus\_development \\
+sampling & partition &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{3}{*}{stratified on 5 target quantile bins} & train & 1196 & 0.2390 & 0.1550 & 0.2358 & 0.1388 & 0.0012 \\
+ & val & 399 & 0.2342 & 0.1500 & 0.2257 & 0.1328 & -0.0036 \\
+ & test & 399 & NaN & NaN & NaN & NaN & NaN \\
+\cline{1-8}
+\multirow[t]{3}{*}{plain random} & train & 1196 & 0.2457 & 0.1600 & 0.2376 & 0.1455 & 0.0013 \\
+ & val & 399 & 0.2406 & 0.1600 & 0.2311 & 0.1454 & -0.0038 \\
+ & test & 399 & NaN & NaN & NaN & NaN & NaN \\
+\cline{1-8}
+\bottomrule
+\end{tabular}

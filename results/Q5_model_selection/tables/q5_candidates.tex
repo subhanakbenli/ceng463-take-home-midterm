@@ -1,0 +1,15 @@
+\begin{tabular}{llllll}
+\toprule
+ & model & role & family & tuned\_in & hyperparameters \\
+name &  &  &  &  &  \\
+\midrule
+dummy & Majority dummy & reference & baseline (majority class) & q2\_final\_configs & none \\
+logreg & Logistic Regression & candidate & linear, probabilistic & q2\_final\_configs & C=100.0, class\_weight=None \\
+nb & Naive Bayes & candidate & probabilistic (generative) & q2\_final\_configs & representation=bernoulli, n\_bins=3, alpha=50.0 \\
+knn & k-NN & candidate & instance-based & q2\_final\_configs & n\_neighbors=15, weights=distance \\
+tree & Decision Tree & candidate & single tree & q4\_final\_configs & criterion=gini, max\_depth=20, min\_samples\_leaf=1, ccp\_alpha=0.0005 \\
+rf & Random Forest & candidate & ensemble (bagging) & q4\_final\_configs & max\_depth=None, max\_features=0.3, n\_estimators=300 \\
+adaboost & AdaBoost & candidate & ensemble (boosting) & q4\_final\_configs & learning\_rate=1.5, n\_estimators=1500 \\
+gb & Gradient Boosting & candidate & ensemble (boosting) & q4\_final\_configs & learning\_rate=0.3, n\_estimators=600 \\
+\bottomrule
+\end{tabular}

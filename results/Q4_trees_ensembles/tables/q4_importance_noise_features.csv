@@ -1,0 +1,7 @@
+model,feature,impurity_train,impurity_rank,n_features,real_features_ranked_below,permutation_train_mean,permutation_val_mean,permutation_val_std
+Decision Tree (fully grown),noise_numeric,0.08463882900513979,4,25,21,0.12431927910853299,0.005567642255164573,0.004707308098341585
+Decision Tree (fully grown),noise_category,0.2054658469820395,1,25,23,0.13645380609027696,0.0029951127027398215,0.0035049395541435417
+Decision Tree (selected),noise_numeric,0.005114178268890225,12,25,12,0.0,0.0,0.0
+Decision Tree (selected),noise_category,0.0,19,25,0,0.0,0.0,0.0
+Random Forest (selected),noise_numeric,0.07309443949688553,5,25,20,0.04592662905061062,-0.0038219120485148304,0.002026764510741744
+Random Forest (selected),noise_category,0.207156797947366,1,25,23,0.09171048741399743,-0.0007943171003344296,0.0016246475326566012

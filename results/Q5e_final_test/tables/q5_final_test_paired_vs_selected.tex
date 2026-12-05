@@ -1,0 +1,77 @@
+\begin{tabular}{lllllllllllllllr}
+\toprule
+ &  &  & selected\_model & observed\_a & observed\_b & observed\_difference & bootstrap\_mean\_difference & ci\_low & ci\_high & ci\_excludes\_zero & share\_a\_ahead & share\_b\_ahead & share\_tied & sampling\_unit & n\_resamples \\
+fit & other_model & metric &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{28}{*}{primary} & \multirow[t]{4}{*}{dummy} & accuracy & tree & 0.8102 & 0.7651 & 0.0451 & 0.0450 & 0.0359 & 0.0543 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6942 & 0.4335 & 0.2608 & 0.2606 & 0.2463 & 0.2743 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7950 & 0.5000 & 0.2950 & 0.2947 & 0.2817 & 0.3080 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5697 & 0.2349 & 0.3348 & 0.3346 & 0.3138 & 0.3561 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{logreg} & accuracy & tree & 0.8102 & 0.8117 & -0.0015 & -0.0015 & -0.0081 & 0.0047 & False & 0.3128 & 0.6714 & 0.0158 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6942 & 0.6844 & 0.0098 & 0.0097 & -0.0017 & 0.0208 & False & 0.9530 & 0.0470 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7950 & 0.7894 & 0.0056 & 0.0055 & -0.0050 & 0.0161 & False & 0.8444 & 0.1556 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5697 & 0.5895 & -0.0198 & -0.0202 & -0.0373 & -0.0034 & True & 0.0110 & 0.9890 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{nb} & accuracy & tree & 0.8102 & 0.7320 & 0.0782 & 0.0781 & 0.0674 & 0.0889 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6942 & 0.6644 & 0.0298 & 0.0296 & 0.0149 & 0.0435 & True & 0.9998 & 0.0002 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7950 & 0.7471 & 0.0479 & 0.0478 & 0.0364 & 0.0589 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5697 & 0.4860 & 0.0837 & 0.0832 & 0.0624 & 0.1037 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{knn} & accuracy & tree & 0.8102 & 0.8077 & 0.0025 & 0.0025 & -0.0053 & 0.0105 & False & 0.7300 & 0.2584 & 0.0116 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6942 & 0.6916 & 0.0027 & 0.0026 & -0.0108 & 0.0157 & False & 0.6500 & 0.3500 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7950 & 0.7804 & 0.0145 & 0.0144 & 0.0018 & 0.0268 & True & 0.9894 & 0.0106 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5697 & 0.5618 & 0.0079 & 0.0075 & -0.0145 & 0.0285 & False & 0.7558 & 0.2442 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{rf} & accuracy & tree & 0.8102 & 0.8251 & -0.0149 & -0.0149 & -0.0221 & -0.0075 & True & 0.0002 & 0.9998 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6942 & 0.7278 & -0.0336 & -0.0336 & -0.0456 & -0.0216 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7950 & 0.8347 & -0.0397 & -0.0398 & -0.0499 & -0.0300 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5697 & 0.6522 & -0.0825 & -0.0826 & -0.0978 & -0.0673 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{adaboost} & accuracy & tree & 0.8102 & 0.8181 & -0.0080 & -0.0079 & -0.0133 & -0.0027 & True & 0.0012 & 0.9980 & 0.0008 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6942 & 0.6957 & -0.0014 & -0.0014 & -0.0110 & 0.0079 & False & 0.3918 & 0.6082 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7950 & 0.8128 & -0.0179 & -0.0179 & -0.0254 & -0.0103 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5697 & 0.6118 & -0.0422 & -0.0422 & -0.0540 & -0.0304 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{gb} & accuracy & tree & 0.8102 & 0.8201 & -0.0099 & -0.0099 & -0.0165 & -0.0031 & True & 0.0026 & 0.9966 & 0.0008 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6942 & 0.7187 & -0.0244 & -0.0245 & -0.0353 & -0.0135 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7950 & 0.8316 & -0.0367 & -0.0368 & -0.0461 & -0.0277 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5697 & 0.6359 & -0.0662 & -0.0664 & -0.0828 & -0.0501 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{1-16} \cline{2-16}
+\multirow[t]{28}{*}{secondary} & \multirow[t]{4}{*}{dummy} & accuracy & tree & 0.8108 & 0.7651 & 0.0456 & 0.0456 & 0.0364 & 0.0551 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6957 & 0.4335 & 0.2622 & 0.2620 & 0.2476 & 0.2759 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7981 & 0.5000 & 0.2981 & 0.2978 & 0.2845 & 0.3108 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5739 & 0.2349 & 0.3390 & 0.3389 & 0.3175 & 0.3605 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{logreg} & accuracy & tree & 0.8108 & 0.8125 & -0.0018 & -0.0018 & -0.0082 & 0.0047 & False & 0.2810 & 0.7036 & 0.0154 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6957 & 0.6867 & 0.0090 & 0.0089 & -0.0028 & 0.0209 & False & 0.9346 & 0.0654 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7981 & 0.7863 & 0.0118 & 0.0117 & 0.0017 & 0.0219 & True & 0.9880 & 0.0120 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5739 & 0.5870 & -0.0131 & -0.0135 & -0.0310 & 0.0039 & False & 0.0674 & 0.9326 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{nb} & accuracy & tree & 0.8108 & 0.7320 & 0.0788 & 0.0787 & 0.0679 & 0.0892 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6957 & 0.6642 & 0.0315 & 0.0313 & 0.0164 & 0.0455 & True & 0.9998 & 0.0002 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7981 & 0.7454 & 0.0527 & 0.0526 & 0.0415 & 0.0635 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5739 & 0.4826 & 0.0913 & 0.0908 & 0.0695 & 0.1118 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{knn} & accuracy & tree & 0.8108 & 0.8018 & 0.0090 & 0.0090 & 0.0010 & 0.0169 & True & 0.9856 & 0.0126 & 0.0018 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6957 & 0.6801 & 0.0157 & 0.0156 & 0.0025 & 0.0286 & True & 0.9882 & 0.0116 & 0.0002 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7981 & 0.7753 & 0.0228 & 0.0226 & 0.0100 & 0.0349 & True & 1.0000 & 0.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5739 & 0.5546 & 0.0192 & 0.0188 & -0.0029 & 0.0402 & False & 0.9540 & 0.0460 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{rf} & accuracy & tree & 0.8108 & 0.8233 & -0.0125 & -0.0126 & -0.0199 & -0.0054 & True & 0.0002 & 0.9998 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6957 & 0.7229 & -0.0272 & -0.0273 & -0.0392 & -0.0159 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7981 & 0.8295 & -0.0314 & -0.0316 & -0.0415 & -0.0222 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5739 & 0.6442 & -0.0703 & -0.0704 & -0.0857 & -0.0556 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{adaboost} & accuracy & tree & 0.8108 & 0.8165 & -0.0057 & -0.0057 & -0.0112 & -0.0004 & True & 0.0148 & 0.9814 & 0.0038 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6957 & 0.6940 & 0.0017 & 0.0017 & -0.0078 & 0.0112 & False & 0.6414 & 0.3586 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7981 & 0.8114 & -0.0133 & -0.0134 & -0.0207 & -0.0063 & True & 0.0002 & 0.9998 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5739 & 0.6104 & -0.0365 & -0.0365 & -0.0486 & -0.0242 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{2-16}
+ & \multirow[t]{4}{*}{gb} & accuracy & tree & 0.8108 & 0.8148 & -0.0040 & -0.0040 & -0.0112 & 0.0031 & False & 0.1260 & 0.8662 & 0.0078 & one test booking (row), resampled with replacement & 5000 \\
+ &  & f1\_macro & tree & 0.6957 & 0.7130 & -0.0173 & -0.0175 & -0.0288 & -0.0064 & True & 0.0008 & 0.9992 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & roc\_auc & tree & 0.7981 & 0.8274 & -0.0293 & -0.0294 & -0.0387 & -0.0202 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+ &  & pr\_auc & tree & 0.5739 & 0.6322 & -0.0583 & -0.0585 & -0.0754 & -0.0414 & True & 0.0000 & 1.0000 & 0.0000 & one test booking (row), resampled with replacement & 5000 \\
+\cline{1-16} \cline{2-16}
+\bottomrule
+\end{tabular}

@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrll}
+\toprule
+ & n\_features & spearman & kendall & top10\_overlap & top3\_stratified & top3\_temporal \\
+model &  &  &  &  &  &  \\
+\midrule
+Decision Tree & 23 & 0.6621 & 0.5919 & 7 & agent, lead\_time, total\_of\_special\_requests & agent, lead\_time, customer\_type \\
+Random Forest & 23 & 0.6601 & 0.5178 & 8 & lead\_time, agent, total\_of\_special\_requests & agent, lead\_time, market\_segment \\
+AdaBoost & 23 & 0.8479 & 0.7012 & 9 & agent, lead\_time, total\_of\_special\_requests & agent, lead\_time, customer\_type \\
+Gradient Boosting & 23 & 0.7194 & 0.5415 & 8 & lead\_time, agent, total\_of\_special\_requests & agent, lead\_time, market\_segment \\
+\bottomrule
+\end{tabular}

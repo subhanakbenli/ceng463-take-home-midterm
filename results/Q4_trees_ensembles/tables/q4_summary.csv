@@ -1,0 +1,6 @@
+model,cv_f1_macro_mean,cv_f1_macro_std,val_f1_macro,val_accuracy,train_time_s,inference_ms_per_1000_rows,top3_permutation_val,top3_impurity_train
+Logistic Regression (Q2 reference),0.6918997920641653,0.007638617432932643,0.6840050701941149,0.8140185539684877,1.5652719919999072,3.555621852461092,"arrival_date_month, arrival_date_week_number, agent",not available
+Decision Tree,0.7032927417427715,0.00824569372629686,0.6859891319224808,0.8085701663967015,0.4252985859998262,3.360101605021966,"agent, lead_time, total_of_special_requests","lead_time, agent, total_of_special_requests"
+Random Forest,0.7274016470973019,0.006458150512174758,0.7186009121906878,0.821823001030776,17.419531442000334,50.13604343985946,"lead_time, agent, total_of_special_requests","lead_time, adr, agent"
+AdaBoost,0.6991607146676376,0.004078992912168487,0.6841877164571318,0.8118097481961419,51.479718562000016,165.50121160363165,"agent, lead_time, total_of_special_requests","agent, lead_time, company"
+Gradient Boosting,0.7255131570271829,0.00898330085909315,0.70822134520211,0.8132822853777057,45.22241922500007,9.97450581650316,"lead_time, agent, total_of_special_requests","lead_time, agent, adr"

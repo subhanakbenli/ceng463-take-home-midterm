@@ -1,0 +1,19 @@
+\begin{tabular}{lllrrrr}
+\toprule
+ &  &  & impurity\_train & permutation\_val\_mean & permutation\_val\_std & val\_f1\_macro \\
+model & data & column &  &  &  &  \\
+\midrule
+\multirow[t]{4}{*}{Random Forest} & original data & agent & 0.0906 & 0.0869 & 0.0049 & 0.6415 \\
+\cline{2-7}
+ & \multirow[t]{3}{*}{with duplicate} & agent & 0.0546 & 0.0806 & 0.0041 & 0.6458 \\
+ &  & agent\_copy & 0.0504 & 0.0658 & 0.0037 & 0.6458 \\
+ &  & both shuffled together & 0.1050 & 0.0864 & 0.0044 & 0.6458 \\
+\cline{1-7} \cline{2-7}
+\multirow[t]{4}{*}{Gradient Boosting} & original data & agent & 0.2091 & 0.0656 & 0.0060 & 0.6445 \\
+\cline{2-7}
+ & \multirow[t]{3}{*}{with duplicate} & agent & 0.1390 & 0.0616 & 0.0040 & 0.6445 \\
+ &  & agent\_copy & 0.0701 & 0.0189 & 0.0038 & 0.6445 \\
+ &  & both shuffled together & 0.2091 & 0.0676 & 0.0041 & 0.6445 \\
+\cline{1-7} \cline{2-7}
+\bottomrule
+\end{tabular}
